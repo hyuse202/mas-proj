@@ -1,0 +1,7 @@
+{
+    "demand": 1000,
+    "inventory": 600,
+    "shortage": 400,
+    "deadline": 3,
+    "budget": 2000
+}

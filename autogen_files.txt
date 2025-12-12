@@ -1,0 +1,1596 @@
+/tmp/tmp.tXbOYgJTzP:
+total 300
+drwxrwxr-x  3 hyuse hyuse   4096 Dec 12 15:55 annotated_types
+drwxrwxr-x  3 hyuse hyuse   4096 Dec 12 15:55 annotated_types-0.7.0.dist-info
+drwxrwxr-x 11 hyuse hyuse   4096 Dec 12 15:55 autogen_agentchat
+drwxrwxr-x  3 hyuse hyuse   4096 Dec 12 15:55 autogen_agentchat-0.7.5.dist-info
+drwxrwxr-x 11 hyuse hyuse   4096 Dec 12 15:55 autogen_core
+drwxrwxr-x  3 hyuse hyuse   4096 Dec 12 15:55 autogen_core-0.7.5.dist-info
+drwxrwxr-x  4 hyuse hyuse   4096 Dec 12 15:55 google
+drwxrwxr-x  4 hyuse hyuse   4096 Dec 12 15:55 importlib_metadata
+drwxrwxr-x  3 hyuse hyuse   4096 Dec 12 15:55 importlib_metadata-8.7.0.dist-info
+drwxrwxr-x  3 hyuse hyuse   4096 Dec 12 15:55 jsonref-1.1.0.dist-info
+-rw-rw-r--  1 hyuse hyuse  18003 Dec 12 15:55 jsonref.py
+drwxrwxr-x 14 hyuse hyuse   4096 Dec 12 15:55 opentelemetry
+drwxrwxr-x  3 hyuse hyuse   4096 Dec 12 15:55 opentelemetry_api-1.39.1.dist-info
+drwxrwxr-x  3 hyuse hyuse   4096 Dec 12 15:55 PIL
+drwxrwxr-x  3 hyuse hyuse   4096 Dec 12 15:55 pillow-12.0.0.dist-info
+drwxrwxr-x  2 hyuse hyuse   4096 Dec 12 15:55 pillow.libs
+drwxrwxr-x  2 hyuse hyuse   4096 Dec 12 15:55 protobuf-5.29.5.dist-info
+-rw-rw-r--  1 hyuse hyuse   6425 Dec 12 15:55 proxytypes.py
+drwxrwxr-x  3 hyuse hyuse   4096 Dec 12 15:55 pyautogen
+drwxrwxr-x  3 hyuse hyuse   4096 Dec 12 15:55 pyautogen-0.10.0.dist-info
+drwxrwxr-x  2 hyuse hyuse   4096 Dec 12 15:55 __pycache__
+drwxrwxr-x  8 hyuse hyuse   4096 Dec 12 15:55 pydantic
+drwxrwxr-x  3 hyuse hyuse   4096 Dec 12 15:55 pydantic-2.12.5.dist-info
+drwxrwxr-x  3 hyuse hyuse   4096 Dec 12 15:55 pydantic_core
+drwxrwxr-x  3 hyuse hyuse   4096 Dec 12 15:55 pydantic_core-2.41.5.dist-info
+drwxrwxr-x  3 hyuse hyuse   4096 Dec 12 15:55 typing_extensions-4.15.0.dist-info
+-rw-rw-r--  1 hyuse hyuse 160429 Dec 12 15:55 typing_extensions.py
+drwxrwxr-x  3 hyuse hyuse   4096 Dec 12 15:55 typing_inspection
+drwxrwxr-x  3 hyuse hyuse   4096 Dec 12 15:55 typing_inspection-0.4.2.dist-info
+drwxrwxr-x  4 hyuse hyuse   4096 Dec 12 15:55 zipp
+drwxrwxr-x  3 hyuse hyuse   4096 Dec 12 15:55 zipp-3.23.0.dist-info
+
+/tmp/tmp.tXbOYgJTzP/annotated_types:
+total 28
+-rw-rw-r-- 1 hyuse hyuse 13819 Dec 12 15:55 __init__.py
+drwxrwxr-x 2 hyuse hyuse  4096 Dec 12 15:55 __pycache__
+-rw-rw-r-- 1 hyuse hyuse     0 Dec 12 15:55 py.typed
+-rw-rw-r-- 1 hyuse hyuse  6421 Dec 12 15:55 test_cases.py
+
+/tmp/tmp.tXbOYgJTzP/annotated_types/__pycache__:
+total 36
+-rw-rw-r-- 1 hyuse hyuse 18591 Dec 12 15:55 __init__.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 13210 Dec 12 15:55 test_cases.cpython-312.pyc
+
+/tmp/tmp.tXbOYgJTzP/annotated_types-0.7.0.dist-info:
+total 32
+-rw-rw-r-- 1 hyuse hyuse     4 Dec 12 15:55 INSTALLER
+drwxrwxr-x 2 hyuse hyuse  4096 Dec 12 15:55 licenses
+-rw-rw-r-- 1 hyuse hyuse 15046 Dec 12 15:55 METADATA
+-rw-rw-r-- 1 hyuse hyuse   802 Dec 12 15:55 RECORD
+-rw-rw-r-- 1 hyuse hyuse    87 Dec 12 15:55 WHEEL
+
+/tmp/tmp.tXbOYgJTzP/annotated_types-0.7.0.dist-info/licenses:
+total 4
+-rw-rw-r-- 1 hyuse hyuse 1083 Dec 12 15:55 LICENSE
+
+/tmp/tmp.tXbOYgJTzP/autogen_agentchat:
+total 64
+drwxrwxr-x 3 hyuse hyuse  4096 Dec 12 15:55 agents
+drwxrwxr-x 3 hyuse hyuse  4096 Dec 12 15:55 base
+drwxrwxr-x 3 hyuse hyuse  4096 Dec 12 15:55 conditions
+-rw-rw-r-- 1 hyuse hyuse   418 Dec 12 15:55 __init__.py
+-rw-rw-r-- 1 hyuse hyuse 24531 Dec 12 15:55 messages.py
+drwxrwxr-x 2 hyuse hyuse  4096 Dec 12 15:55 __pycache__
+-rw-rw-r-- 1 hyuse hyuse     0 Dec 12 15:55 py.typed
+drwxrwxr-x 3 hyuse hyuse  4096 Dec 12 15:55 state
+drwxrwxr-x 4 hyuse hyuse  4096 Dec 12 15:55 teams
+drwxrwxr-x 3 hyuse hyuse  4096 Dec 12 15:55 tools
+drwxrwxr-x 3 hyuse hyuse  4096 Dec 12 15:55 ui
+drwxrwxr-x 3 hyuse hyuse  4096 Dec 12 15:55 utils
+
+/tmp/tmp.tXbOYgJTzP/autogen_agentchat/agents:
+total 176
+-rw-rw-r-- 1 hyuse hyuse 78803 Dec 12 15:55 _assistant_agent.py
+-rw-rw-r-- 1 hyuse hyuse 10926 Dec 12 15:55 _base_chat_agent.py
+-rw-rw-r-- 1 hyuse hyuse 40327 Dec 12 15:55 _code_executor_agent.py
+-rw-rw-r-- 1 hyuse hyuse   811 Dec 12 15:55 __init__.py
+-rw-rw-r-- 1 hyuse hyuse  7295 Dec 12 15:55 _message_filter_agent.py
+drwxrwxr-x 2 hyuse hyuse  4096 Dec 12 15:55 __pycache__
+-rw-rw-r-- 1 hyuse hyuse 13067 Dec 12 15:55 _society_of_mind_agent.py
+-rw-rw-r-- 1 hyuse hyuse 10776 Dec 12 15:55 _user_proxy_agent.py
+
+/tmp/tmp.tXbOYgJTzP/autogen_agentchat/agents/__pycache__:
+total 172
+-rw-rw-r-- 1 hyuse hyuse 73511 Dec 12 15:55 _assistant_agent.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 12095 Dec 12 15:55 _base_chat_agent.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 40381 Dec 12 15:55 _code_executor_agent.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   916 Dec 12 15:55 __init__.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  9263 Dec 12 15:55 _message_filter_agent.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 14439 Dec 12 15:55 _society_of_mind_agent.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 13873 Dec 12 15:55 _user_proxy_agent.cpython-312.pyc
+
+/tmp/tmp.tXbOYgJTzP/autogen_agentchat/base:
+total 32
+-rw-rw-r-- 1 hyuse hyuse 3353 Dec 12 15:55 _chat_agent.py
+-rw-rw-r-- 1 hyuse hyuse 2361 Dec 12 15:55 _handoff.py
+-rw-rw-r-- 1 hyuse hyuse  485 Dec 12 15:55 __init__.py
+drwxrwxr-x 2 hyuse hyuse 4096 Dec 12 15:55 __pycache__
+-rw-rw-r-- 1 hyuse hyuse 2567 Dec 12 15:55 _task.py
+-rw-rw-r-- 1 hyuse hyuse 1601 Dec 12 15:55 _team.py
+-rw-rw-r-- 1 hyuse hyuse 7523 Dec 12 15:55 _termination.py
+
+/tmp/tmp.tXbOYgJTzP/autogen_agentchat/base/__pycache__:
+total 36
+-rw-rw-r-- 1 hyuse hyuse  4696 Dec 12 15:55 _chat_agent.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  2767 Dec 12 15:55 _handoff.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   606 Dec 12 15:55 __init__.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  3176 Dec 12 15:55 _task.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  2563 Dec 12 15:55 _team.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 11837 Dec 12 15:55 _termination.cpython-312.pyc
+
+/tmp/tmp.tXbOYgJTzP/autogen_agentchat/conditions:
+total 32
+-rw-rw-r-- 1 hyuse hyuse   770 Dec 12 15:55 __init__.py
+drwxrwxr-x 2 hyuse hyuse  4096 Dec 12 15:55 __pycache__
+-rw-rw-r-- 1 hyuse hyuse 22531 Dec 12 15:55 _terminations.py
+
+/tmp/tmp.tXbOYgJTzP/autogen_agentchat/conditions/__pycache__:
+total 36
+-rw-rw-r-- 1 hyuse hyuse   775 Dec 12 15:55 __init__.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 31198 Dec 12 15:55 _terminations.cpython-312.pyc
+
+/tmp/tmp.tXbOYgJTzP/autogen_agentchat/__pycache__:
+total 36
+-rw-rw-r-- 1 hyuse hyuse   614 Dec 12 15:55 __init__.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 29220 Dec 12 15:55 messages.cpython-312.pyc
+
+/tmp/tmp.tXbOYgJTzP/autogen_agentchat/state:
+total 12
+-rw-rw-r-- 1 hyuse hyuse  640 Dec 12 15:55 __init__.py
+drwxrwxr-x 2 hyuse hyuse 4096 Dec 12 15:55 __pycache__
+-rw-rw-r-- 1 hyuse hyuse 2540 Dec 12 15:55 _states.py
+
+/tmp/tmp.tXbOYgJTzP/autogen_agentchat/state/__pycache__:
+total 12
+-rw-rw-r-- 1 hyuse hyuse  665 Dec 12 15:55 __init__.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 4853 Dec 12 15:55 _states.cpython-312.pyc
+
+/tmp/tmp.tXbOYgJTzP/autogen_agentchat/teams:
+total 12
+drwxrwxr-x 5 hyuse hyuse 4096 Dec 12 15:55 _group_chat
+-rw-rw-r-- 1 hyuse hyuse  773 Dec 12 15:55 __init__.py
+drwxrwxr-x 2 hyuse hyuse 4096 Dec 12 15:55 __pycache__
+
+/tmp/tmp.tXbOYgJTzP/autogen_agentchat/teams/_group_chat:
+total 156
+-rw-rw-r-- 1 hyuse hyuse 14831 Dec 12 15:55 _base_group_chat_manager.py
+-rw-rw-r-- 1 hyuse hyuse 38510 Dec 12 15:55 _base_group_chat.py
+-rw-rw-r-- 1 hyuse hyuse  9661 Dec 12 15:55 _chat_agent_container.py
+-rw-rw-r-- 1 hyuse hyuse  3052 Dec 12 15:55 _events.py
+drwxrwxr-x 3 hyuse hyuse  4096 Dec 12 15:55 _graph
+-rw-rw-r-- 1 hyuse hyuse     0 Dec 12 15:55 __init__.py
+drwxrwxr-x 3 hyuse hyuse  4096 Dec 12 15:55 _magentic_one
+drwxrwxr-x 2 hyuse hyuse  4096 Dec 12 15:55 __pycache__
+-rw-rw-r-- 1 hyuse hyuse 14424 Dec 12 15:55 _round_robin_group_chat.py
+-rw-rw-r-- 1 hyuse hyuse 35293 Dec 12 15:55 _selector_group_chat.py
+-rw-rw-r-- 1 hyuse hyuse  2839 Dec 12 15:55 _sequential_routed_agent.py
+-rw-rw-r-- 1 hyuse hyuse 14447 Dec 12 15:55 _swarm_group_chat.py
+
+/tmp/tmp.tXbOYgJTzP/autogen_agentchat/teams/_group_chat/_graph:
+total 60
+-rw-rw-r-- 1 hyuse hyuse 38441 Dec 12 15:55 _digraph_group_chat.py
+-rw-rw-r-- 1 hyuse hyuse  9114 Dec 12 15:55 _graph_builder.py
+-rw-rw-r-- 1 hyuse hyuse   295 Dec 12 15:55 __init__.py
+drwxrwxr-x 2 hyuse hyuse  4096 Dec 12 15:55 __pycache__
+
+/tmp/tmp.tXbOYgJTzP/autogen_agentchat/teams/_group_chat/_graph/__pycache__:
+total 60
+-rw-rw-r-- 1 hyuse hyuse 41084 Dec 12 15:55 _digraph_group_chat.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 10466 Dec 12 15:55 _graph_builder.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   451 Dec 12 15:55 __init__.cpython-312.pyc
+
+/tmp/tmp.tXbOYgJTzP/autogen_agentchat/teams/_group_chat/_magentic_one:
+total 52
+-rw-rw-r-- 1 hyuse hyuse   102 Dec 12 15:55 __init__.py
+-rw-rw-r-- 1 hyuse hyuse  9423 Dec 12 15:55 _magentic_one_group_chat.py
+-rw-rw-r-- 1 hyuse hyuse 22888 Dec 12 15:55 _magentic_one_orchestrator.py
+-rw-rw-r-- 1 hyuse hyuse  5952 Dec 12 15:55 _prompts.py
+drwxrwxr-x 2 hyuse hyuse  4096 Dec 12 15:55 __pycache__
+
+/tmp/tmp.tXbOYgJTzP/autogen_agentchat/teams/_group_chat/_magentic_one/__pycache__:
+total 52
+-rw-rw-r-- 1 hyuse hyuse   298 Dec 12 15:55 __init__.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 10600 Dec 12 15:55 _magentic_one_group_chat.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 28572 Dec 12 15:55 _magentic_one_orchestrator.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  6625 Dec 12 15:55 _prompts.cpython-312.pyc
+
+/tmp/tmp.tXbOYgJTzP/autogen_agentchat/teams/_group_chat/__pycache__:
+total 172
+-rw-rw-r-- 1 hyuse hyuse 38251 Dec 12 15:55 _base_group_chat.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 17282 Dec 12 15:55 _base_group_chat_manager.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 12692 Dec 12 15:55 _chat_agent_container.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  4622 Dec 12 15:55 _events.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   180 Dec 12 15:55 __init__.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 16479 Dec 12 15:55 _round_robin_group_chat.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 37745 Dec 12 15:55 _selector_group_chat.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  4199 Dec 12 15:55 _sequential_routed_agent.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 16069 Dec 12 15:55 _swarm_group_chat.cpython-312.pyc
+
+/tmp/tmp.tXbOYgJTzP/autogen_agentchat/teams/__pycache__:
+total 4
+-rw-rw-r-- 1 hyuse hyuse 898 Dec 12 15:55 __init__.cpython-312.pyc
+
+/tmp/tmp.tXbOYgJTzP/autogen_agentchat/tools:
+total 24
+-rw-rw-r-- 1 hyuse hyuse 3944 Dec 12 15:55 _agent.py
+-rw-rw-r-- 1 hyuse hyuse   95 Dec 12 15:55 __init__.py
+drwxrwxr-x 2 hyuse hyuse 4096 Dec 12 15:55 __pycache__
+-rw-rw-r-- 1 hyuse hyuse 2861 Dec 12 15:55 _task_runner_tool.py
+-rw-rw-r-- 1 hyuse hyuse 5779 Dec 12 15:55 _team.py
+
+/tmp/tmp.tXbOYgJTzP/autogen_agentchat/tools/__pycache__:
+total 28
+-rw-rw-r-- 1 hyuse hyuse 4833 Dec 12 15:55 _agent.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  287 Dec 12 15:55 __init__.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 4601 Dec 12 15:55 _task_runner_tool.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 6612 Dec 12 15:55 _team.cpython-312.pyc
+
+/tmp/tmp.tXbOYgJTzP/autogen_agentchat/ui:
+total 20
+-rw-rw-r-- 1 hyuse hyuse 9119 Dec 12 15:55 _console.py
+-rw-rw-r-- 1 hyuse hyuse  179 Dec 12 15:55 __init__.py
+drwxrwxr-x 2 hyuse hyuse 4096 Dec 12 15:55 __pycache__
+
+/tmp/tmp.tXbOYgJTzP/autogen_agentchat/ui/__pycache__:
+total 16
+-rw-rw-r-- 1 hyuse hyuse 10739 Dec 12 15:55 _console.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   375 Dec 12 15:55 __init__.cpython-312.pyc
+
+/tmp/tmp.tXbOYgJTzP/autogen_agentchat/utils:
+total 12
+-rw-rw-r-- 1 hyuse hyuse  185 Dec 12 15:55 __init__.py
+drwxrwxr-x 2 hyuse hyuse 4096 Dec 12 15:55 __pycache__
+-rw-rw-r-- 1 hyuse hyuse 1537 Dec 12 15:55 _utils.py
+
+/tmp/tmp.tXbOYgJTzP/autogen_agentchat/utils/__pycache__:
+total 8
+-rw-rw-r-- 1 hyuse hyuse  379 Dec 12 15:55 __init__.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 2127 Dec 12 15:55 _utils.cpython-312.pyc
+
+/tmp/tmp.tXbOYgJTzP/autogen_agentchat-0.7.5.dist-info:
+total 28
+-rw-rw-r-- 1 hyuse hyuse    4 Dec 12 15:55 INSTALLER
+drwxrwxr-x 2 hyuse hyuse 4096 Dec 12 15:55 licenses
+-rw-rw-r-- 1 hyuse hyuse 2543 Dec 12 15:55 METADATA
+-rw-rw-r-- 1 hyuse hyuse 8382 Dec 12 15:55 RECORD
+-rw-rw-r-- 1 hyuse hyuse   87 Dec 12 15:55 WHEEL
+
+/tmp/tmp.tXbOYgJTzP/autogen_agentchat-0.7.5.dist-info/licenses:
+total 4
+-rw-rw-r-- 1 hyuse hyuse 1141 Dec 12 15:55 LICENSE-CODE
+
+/tmp/tmp.tXbOYgJTzP/autogen_core:
+total 316
+-rw-rw-r-- 1 hyuse hyuse  2065 Dec 12 15:55 _agent_id.py
+-rw-rw-r-- 1 hyuse hyuse  4835 Dec 12 15:55 _agent_instantiation.py
+-rw-rw-r-- 1 hyuse hyuse   111 Dec 12 15:55 _agent_metadata.py
+-rw-rw-r-- 1 hyuse hyuse  1798 Dec 12 15:55 _agent_proxy.py
+-rw-rw-r-- 1 hyuse hyuse  1972 Dec 12 15:55 _agent.py
+-rw-rw-r-- 1 hyuse hyuse 10633 Dec 12 15:55 _agent_runtime.py
+-rw-rw-r-- 1 hyuse hyuse   152 Dec 12 15:55 _agent_type.py
+-rw-rw-r-- 1 hyuse hyuse  9857 Dec 12 15:55 _base_agent.py
+-rw-rw-r-- 1 hyuse hyuse  1929 Dec 12 15:55 _cache_store.py
+-rw-rw-r-- 1 hyuse hyuse  1474 Dec 12 15:55 _cancellation_token.py
+-rw-rw-r-- 1 hyuse hyuse  9330 Dec 12 15:55 _closure_agent.py
+drwxrwxr-x 3 hyuse hyuse  4096 Dec 12 15:55 code_executor
+-rw-rw-r-- 1 hyuse hyuse 14408 Dec 12 15:55 _component_config.py
+-rw-rw-r-- 1 hyuse hyuse   351 Dec 12 15:55 _constants.py
+-rw-rw-r-- 1 hyuse hyuse  2208 Dec 12 15:55 _default_subscription.py
+-rw-rw-r-- 1 hyuse hyuse  1111 Dec 12 15:55 _default_topic.py
+-rw-rw-r-- 1 hyuse hyuse   545 Dec 12 15:55 exceptions.py
+-rw-rw-r-- 1 hyuse hyuse 10879 Dec 12 15:55 _function_utils.py
+-rw-rw-r-- 1 hyuse hyuse  4656 Dec 12 15:55 _image.py
+-rw-rw-r-- 1 hyuse hyuse  4114 Dec 12 15:55 __init__.py
+-rw-rw-r-- 1 hyuse hyuse  3251 Dec 12 15:55 _intervention.py
+-rw-rw-r-- 1 hyuse hyuse  9198 Dec 12 15:55 logging.py
+drwxrwxr-x 3 hyuse hyuse  4096 Dec 12 15:55 memory
+-rw-rw-r-- 1 hyuse hyuse   315 Dec 12 15:55 _message_context.py
+-rw-rw-r-- 1 hyuse hyuse  1089 Dec 12 15:55 _message_handler_context.py
+drwxrwxr-x 3 hyuse hyuse  4096 Dec 12 15:55 model_context
+drwxrwxr-x 3 hyuse hyuse  4096 Dec 12 15:55 models
+drwxrwxr-x 2 hyuse hyuse  4096 Dec 12 15:55 __pycache__
+-rw-rw-r-- 1 hyuse hyuse     0 Dec 12 15:55 py.typed
+-rw-rw-r-- 1 hyuse hyuse  9346 Dec 12 15:55 _queue.py
+-rw-rw-r-- 1 hyuse hyuse 20971 Dec 12 15:55 _routed_agent.py
+-rw-rw-r-- 1 hyuse hyuse  2671 Dec 12 15:55 _runtime_impl_helpers.py
+-rw-rw-r-- 1 hyuse hyuse  8514 Dec 12 15:55 _serialization.py
+-rw-rw-r-- 1 hyuse hyuse 43830 Dec 12 15:55 _single_threaded_agent_runtime.py
+-rw-rw-r-- 1 hyuse hyuse  1372 Dec 12 15:55 _subscription_context.py
+-rw-rw-r-- 1 hyuse hyuse  1846 Dec 12 15:55 _subscription.py
+drwxrwxr-x 3 hyuse hyuse  4096 Dec 12 15:55 _telemetry
+drwxrwxr-x 3 hyuse hyuse  4096 Dec 12 15:55 tool_agent
+drwxrwxr-x 3 hyuse hyuse  4096 Dec 12 15:55 tools
+-rw-rw-r-- 1 hyuse hyuse  1620 Dec 12 15:55 _topic.py
+-rw-rw-r-- 1 hyuse hyuse   835 Dec 12 15:55 _type_helpers.py
+-rw-rw-r-- 1 hyuse hyuse  2385 Dec 12 15:55 _type_prefix_subscription.py
+-rw-rw-r-- 1 hyuse hyuse   187 Dec 12 15:55 _types.py
+-rw-rw-r-- 1 hyuse hyuse  2127 Dec 12 15:55 _type_subscription.py
+drwxrwxr-x 3 hyuse hyuse  4096 Dec 12 15:55 utils
+
+/tmp/tmp.tXbOYgJTzP/autogen_core/code_executor:
+total 24
+-rw-rw-r-- 1 hyuse hyuse 3055 Dec 12 15:55 _base.py
+-rw-rw-r-- 1 hyuse hyuse 9561 Dec 12 15:55 _func_with_reqs.py
+-rw-rw-r-- 1 hyuse hyuse  432 Dec 12 15:55 __init__.py
+drwxrwxr-x 2 hyuse hyuse 4096 Dec 12 15:55 __pycache__
+
+/tmp/tmp.tXbOYgJTzP/autogen_core/code_executor/__pycache__:
+total 28
+-rw-rw-r-- 1 hyuse hyuse  4471 Dec 12 15:55 _base.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 13208 Dec 12 15:55 _func_with_reqs.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   529 Dec 12 15:55 __init__.cpython-312.pyc
+
+/tmp/tmp.tXbOYgJTzP/autogen_core/memory:
+total 20
+-rw-rw-r-- 1 hyuse hyuse 3998 Dec 12 15:55 _base_memory.py
+-rw-rw-r-- 1 hyuse hyuse  283 Dec 12 15:55 __init__.py
+-rw-rw-r-- 1 hyuse hyuse 5834 Dec 12 15:55 _list_memory.py
+drwxrwxr-x 2 hyuse hyuse 4096 Dec 12 15:55 __pycache__
+
+/tmp/tmp.tXbOYgJTzP/autogen_core/memory/__pycache__:
+total 20
+-rw-rw-r-- 1 hyuse hyuse 5407 Dec 12 15:55 _base_memory.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  424 Dec 12 15:55 __init__.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 7762 Dec 12 15:55 _list_memory.cpython-312.pyc
+
+/tmp/tmp.tXbOYgJTzP/autogen_core/model_context:
+total 32
+-rw-rw-r-- 1 hyuse hyuse 2025 Dec 12 15:55 _buffered_chat_completion_context.py
+-rw-rw-r-- 1 hyuse hyuse 2742 Dec 12 15:55 _chat_completion_context.py
+-rw-rw-r-- 1 hyuse hyuse 3384 Dec 12 15:55 _head_and_tail_chat_completion_context.py
+-rw-rw-r-- 1 hyuse hyuse  658 Dec 12 15:55 __init__.py
+drwxrwxr-x 2 hyuse hyuse 4096 Dec 12 15:55 __pycache__
+-rw-rw-r-- 1 hyuse hyuse 4481 Dec 12 15:55 _token_limited_chat_completion_context.py
+-rw-rw-r-- 1 hyuse hyuse 1162 Dec 12 15:55 _unbounded_chat_completion_context.py
+
+/tmp/tmp.tXbOYgJTzP/autogen_core/model_context/__pycache__:
+total 36
+-rw-rw-r-- 1 hyuse hyuse 3048 Dec 12 15:55 _buffered_chat_completion_context.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 4237 Dec 12 15:55 _chat_completion_context.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 4506 Dec 12 15:55 _head_and_tail_chat_completion_context.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  710 Dec 12 15:55 __init__.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 5796 Dec 12 15:55 _token_limited_chat_completion_context.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 2045 Dec 12 15:55 _unbounded_chat_completion_context.cpython-312.pyc
+
+/tmp/tmp.tXbOYgJTzP/autogen_core/models:
+total 24
+-rw-rw-r-- 1 hyuse hyuse   814 Dec 12 15:55 __init__.py
+-rw-rw-r-- 1 hyuse hyuse 11971 Dec 12 15:55 _model_client.py
+drwxrwxr-x 2 hyuse hyuse  4096 Dec 12 15:55 __pycache__
+-rw-rw-r-- 1 hyuse hyuse  3787 Dec 12 15:55 _types.py
+
+/tmp/tmp.tXbOYgJTzP/autogen_core/models/__pycache__:
+total 28
+-rw-rw-r-- 1 hyuse hyuse   773 Dec 12 15:55 __init__.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 13215 Dec 12 15:55 _model_client.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  4639 Dec 12 15:55 _types.cpython-312.pyc
+
+/tmp/tmp.tXbOYgJTzP/autogen_core/__pycache__:
+total 316
+-rw-rw-r-- 1 hyuse hyuse  2954 Dec 12 15:55 _agent.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  3828 Dec 12 15:55 _agent_id.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  6123 Dec 12 15:55 _agent_instantiation.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   480 Dec 12 15:55 _agent_metadata.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  3093 Dec 12 15:55 _agent_proxy.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 12722 Dec 12 15:55 _agent_runtime.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   490 Dec 12 15:55 _agent_type.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 12574 Dec 12 15:55 _base_agent.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  3422 Dec 12 15:55 _cache_store.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  2865 Dec 12 15:55 _cancellation_token.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 11569 Dec 12 15:55 _closure_agent.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 15058 Dec 12 15:55 _component_config.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   315 Dec 12 15:55 _constants.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  3520 Dec 12 15:55 _default_subscription.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  1607 Dec 12 15:55 _default_topic.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  1131 Dec 12 15:55 exceptions.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 14772 Dec 12 15:55 _function_utils.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  6663 Dec 12 15:55 _image.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  3278 Dec 12 15:55 __init__.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  4394 Dec 12 15:55 _intervention.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 13296 Dec 12 15:55 logging.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   763 Dec 12 15:55 _message_context.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  2136 Dec 12 15:55 _message_handler_context.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 13117 Dec 12 15:55 _queue.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 22529 Dec 12 15:55 _routed_agent.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  5166 Dec 12 15:55 _runtime_impl_helpers.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 13669 Dec 12 15:55 _serialization.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 51435 Dec 12 15:55 _single_threaded_agent_runtime.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  2389 Dec 12 15:55 _subscription_context.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  2567 Dec 12 15:55 _subscription.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  2304 Dec 12 15:55 _topic.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  1602 Dec 12 15:55 _type_helpers.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  3916 Dec 12 15:55 _type_prefix_subscription.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   539 Dec 12 15:55 _types.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  3618 Dec 12 15:55 _type_subscription.cpython-312.pyc
+
+/tmp/tmp.tXbOYgJTzP/autogen_core/_telemetry:
+total 44
+-rw-rw-r-- 1 hyuse hyuse   22 Dec 12 15:55 _constants.py
+-rw-rw-r-- 1 hyuse hyuse 7862 Dec 12 15:55 _genai.py
+-rw-rw-r-- 1 hyuse hyuse  634 Dec 12 15:55 __init__.py
+-rw-rw-r-- 1 hyuse hyuse 4459 Dec 12 15:55 _propagation.py
+drwxrwxr-x 2 hyuse hyuse 4096 Dec 12 15:55 __pycache__
+-rw-rw-r-- 1 hyuse hyuse 6666 Dec 12 15:55 _tracing_config.py
+-rw-rw-r-- 1 hyuse hyuse 4796 Dec 12 15:55 _tracing.py
+
+/tmp/tmp.tXbOYgJTzP/autogen_core/_telemetry/__pycache__:
+total 44
+-rw-rw-r-- 1 hyuse hyuse  196 Dec 12 15:55 _constants.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 9211 Dec 12 15:55 _genai.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  656 Dec 12 15:55 __init__.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 5179 Dec 12 15:55 _propagation.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 8181 Dec 12 15:55 _tracing_config.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 5271 Dec 12 15:55 _tracing.cpython-312.pyc
+
+/tmp/tmp.tXbOYgJTzP/autogen_core/tool_agent:
+total 16
+-rw-rw-r-- 1 hyuse hyuse 3477 Dec 12 15:55 _caller_loop.py
+-rw-rw-r-- 1 hyuse hyuse  381 Dec 12 15:55 __init__.py
+drwxrwxr-x 2 hyuse hyuse 4096 Dec 12 15:55 __pycache__
+-rw-rw-r-- 1 hyuse hyuse 3109 Dec 12 15:55 _tool_agent.py
+
+/tmp/tmp.tXbOYgJTzP/autogen_core/tool_agent/__pycache__:
+total 16
+-rw-rw-r-- 1 hyuse hyuse 3861 Dec 12 15:55 _caller_loop.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  468 Dec 12 15:55 __init__.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 4965 Dec 12 15:55 _tool_agent.cpython-312.pyc
+
+/tmp/tmp.tXbOYgJTzP/autogen_core/tools:
+total 48
+-rw-rw-r-- 1 hyuse hyuse 9624 Dec 12 15:55 _base.py
+-rw-rw-r-- 1 hyuse hyuse 7501 Dec 12 15:55 _function_tool.py
+-rw-rw-r-- 1 hyuse hyuse  686 Dec 12 15:55 __init__.py
+drwxrwxr-x 2 hyuse hyuse 4096 Dec 12 15:55 __pycache__
+-rw-rw-r-- 1 hyuse hyuse 9999 Dec 12 15:55 _static_workbench.py
+-rw-rw-r-- 1 hyuse hyuse 6882 Dec 12 15:55 _workbench.py
+
+/tmp/tmp.tXbOYgJTzP/autogen_core/tools/__pycache__:
+total 60
+-rw-rw-r-- 1 hyuse hyuse 14591 Dec 12 15:55 _base.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  9409 Dec 12 15:55 _function_tool.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   747 Dec 12 15:55 __init__.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 12343 Dec 12 15:55 _static_workbench.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  9066 Dec 12 15:55 _workbench.cpython-312.pyc
+
+/tmp/tmp.tXbOYgJTzP/autogen_core/utils:
+total 36
+-rw-rw-r-- 1 hyuse hyuse   167 Dec 12 15:55 __init__.py
+-rw-rw-r-- 1 hyuse hyuse 21774 Dec 12 15:55 _json_to_pydantic.py
+-rw-rw-r-- 1 hyuse hyuse   785 Dec 12 15:55 _load_json.py
+drwxrwxr-x 2 hyuse hyuse  4096 Dec 12 15:55 __pycache__
+
+/tmp/tmp.tXbOYgJTzP/autogen_core/utils/__pycache__:
+total 32
+-rw-rw-r-- 1 hyuse hyuse   327 Dec 12 15:55 __init__.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 22893 Dec 12 15:55 _json_to_pydantic.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  1290 Dec 12 15:55 _load_json.cpython-312.pyc
+
+/tmp/tmp.tXbOYgJTzP/autogen_core-0.7.5.dist-info:
+total 28
+-rw-rw-r-- 1 hyuse hyuse     4 Dec 12 15:55 INSTALLER
+drwxrwxr-x 2 hyuse hyuse  4096 Dec 12 15:55 licenses
+-rw-rw-r-- 1 hyuse hyuse  2338 Dec 12 15:55 METADATA
+-rw-rw-r-- 1 hyuse hyuse 10955 Dec 12 15:55 RECORD
+-rw-rw-r-- 1 hyuse hyuse    87 Dec 12 15:55 WHEEL
+
+/tmp/tmp.tXbOYgJTzP/autogen_core-0.7.5.dist-info/licenses:
+total 4
+-rw-rw-r-- 1 hyuse hyuse 1141 Dec 12 15:55 LICENSE-CODE
+
+/tmp/tmp.tXbOYgJTzP/google:
+total 8
+drwxrwxr-x 8 hyuse hyuse 4096 Dec 12 15:55 protobuf
+drwxrwxr-x 2 hyuse hyuse 4096 Dec 12 15:55 _upb
+
+/tmp/tmp.tXbOYgJTzP/google/protobuf:
+total 720
+-rw-rw-r-- 1 hyuse hyuse   1725 Dec 12 15:55 any_pb2.py
+-rw-rw-r-- 1 hyuse hyuse    975 Dec 12 15:55 any.py
+-rw-rw-r-- 1 hyuse hyuse   3145 Dec 12 15:55 api_pb2.py
+drwxrwxr-x 3 hyuse hyuse   4096 Dec 12 15:55 compiler
+-rw-rw-r-- 1 hyuse hyuse   5444 Dec 12 15:55 descriptor_database.py
+-rw-rw-r-- 1 hyuse hyuse 343365 Dec 12 15:55 descriptor_pb2.py
+-rw-rw-r-- 1 hyuse hyuse  48430 Dec 12 15:55 descriptor_pool.py
+-rw-rw-r-- 1 hyuse hyuse  52253 Dec 12 15:55 descriptor.py
+-rw-rw-r-- 1 hyuse hyuse   1805 Dec 12 15:55 duration_pb2.py
+-rw-rw-r-- 1 hyuse hyuse   2672 Dec 12 15:55 duration.py
+-rw-rw-r-- 1 hyuse hyuse   1669 Dec 12 15:55 empty_pb2.py
+-rw-rw-r-- 1 hyuse hyuse   1765 Dec 12 15:55 field_mask_pb2.py
+-rw-rw-r-- 1 hyuse hyuse    346 Dec 12 15:55 __init__.py
+drwxrwxr-x 3 hyuse hyuse   4096 Dec 12 15:55 internal
+-rw-rw-r-- 1 hyuse hyuse  37260 Dec 12 15:55 json_format.py
+-rw-rw-r-- 1 hyuse hyuse   8262 Dec 12 15:55 message_factory.py
+-rw-rw-r-- 1 hyuse hyuse  14042 Dec 12 15:55 message.py
+-rw-rw-r-- 1 hyuse hyuse   4203 Dec 12 15:55 proto_builder.py
+-rw-rw-r-- 1 hyuse hyuse   3094 Dec 12 15:55 proto_json.py
+-rw-rw-r-- 1 hyuse hyuse   3500 Dec 12 15:55 proto.py
+drwxrwxr-x 2 hyuse hyuse   4096 Dec 12 15:55 __pycache__
+drwxrwxr-x 3 hyuse hyuse   4096 Dec 12 15:55 pyext
+-rw-rw-r-- 1 hyuse hyuse   2893 Dec 12 15:55 reflection.py
+-rw-rw-r-- 1 hyuse hyuse   3911 Dec 12 15:55 runtime_version.py
+-rw-rw-r-- 1 hyuse hyuse   8059 Dec 12 15:55 service.py
+-rw-rw-r-- 1 hyuse hyuse  10058 Dec 12 15:55 service_reflection.py
+-rw-rw-r-- 1 hyuse hyuse   1791 Dec 12 15:55 source_context_pb2.py
+-rw-rw-r-- 1 hyuse hyuse   3061 Dec 12 15:55 struct_pb2.py
+-rw-rw-r-- 1 hyuse hyuse   6709 Dec 12 15:55 symbol_database.py
+drwxrwxr-x 3 hyuse hyuse   4096 Dec 12 15:55 testdata
+-rw-rw-r-- 1 hyuse hyuse   3621 Dec 12 15:55 text_encoding.py
+-rw-rw-r-- 1 hyuse hyuse  63477 Dec 12 15:55 text_format.py
+-rw-rw-r-- 1 hyuse hyuse   1815 Dec 12 15:55 timestamp_pb2.py
+-rw-rw-r-- 1 hyuse hyuse   3133 Dec 12 15:55 timestamp.py
+-rw-rw-r-- 1 hyuse hyuse   5438 Dec 12 15:55 type_pb2.py
+-rw-rw-r-- 1 hyuse hyuse   3127 Dec 12 15:55 unknown_fields.py
+drwxrwxr-x 3 hyuse hyuse   4096 Dec 12 15:55 util
+-rw-rw-r-- 1 hyuse hyuse   3037 Dec 12 15:55 wrappers_pb2.py
+
+/tmp/tmp.tXbOYgJTzP/google/protobuf/compiler:
+total 8
+-rw-rw-r-- 1 hyuse hyuse    0 Dec 12 15:55 __init__.py
+-rw-rw-r-- 1 hyuse hyuse 3797 Dec 12 15:55 plugin_pb2.py
+drwxrwxr-x 2 hyuse hyuse 4096 Dec 12 15:55 __pycache__
+
+/tmp/tmp.tXbOYgJTzP/google/protobuf/compiler/__pycache__:
+total 8
+-rw-rw-r-- 1 hyuse hyuse  169 Dec 12 15:55 __init__.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 3309 Dec 12 15:55 plugin_pb2.cpython-312.pyc
+
+/tmp/tmp.tXbOYgJTzP/google/protobuf/internal:
+total 272
+-rw-rw-r-- 1 hyuse hyuse  4787 Dec 12 15:55 api_implementation.py
+-rw-rw-r-- 1 hyuse hyuse  4015 Dec 12 15:55 builder.py
+-rw-rw-r-- 1 hyuse hyuse 21722 Dec 12 15:55 containers.py
+-rw-rw-r-- 1 hyuse hyuse 38770 Dec 12 15:55 decoder.py
+-rw-rw-r-- 1 hyuse hyuse 27297 Dec 12 15:55 encoder.py
+-rw-rw-r-- 1 hyuse hyuse  3747 Dec 12 15:55 enum_type_wrapper.py
+-rw-rw-r-- 1 hyuse hyuse  7225 Dec 12 15:55 extension_dict.py
+-rw-rw-r-- 1 hyuse hyuse 10416 Dec 12 15:55 field_mask.py
+-rw-rw-r-- 1 hyuse hyuse   272 Dec 12 15:55 __init__.py
+-rw-rw-r-- 1 hyuse hyuse  2008 Dec 12 15:55 message_listener.py
+-rw-rw-r-- 1 hyuse hyuse 14073 Dec 12 15:55 _parameterized.py
+drwxrwxr-x 2 hyuse hyuse  4096 Dec 12 15:55 __pycache__
+-rw-rw-r-- 1 hyuse hyuse   434 Dec 12 15:55 python_edition_defaults.py
+-rw-rw-r-- 1 hyuse hyuse 58234 Dec 12 15:55 python_message.py
+-rw-rw-r-- 1 hyuse hyuse  4080 Dec 12 15:55 testing_refleaks.py
+-rw-rw-r-- 1 hyuse hyuse 15471 Dec 12 15:55 type_checkers.py
+-rw-rw-r-- 1 hyuse hyuse 22705 Dec 12 15:55 well_known_types.py
+-rw-rw-r-- 1 hyuse hyuse  7087 Dec 12 15:55 wire_format.py
+
+/tmp/tmp.tXbOYgJTzP/google/protobuf/internal/__pycache__:
+total 324
+-rw-rw-r-- 1 hyuse hyuse  3290 Dec 12 15:55 api_implementation.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  5229 Dec 12 15:55 builder.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 32311 Dec 12 15:55 containers.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 38505 Dec 12 15:55 decoder.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 32620 Dec 12 15:55 encoder.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  4805 Dec 12 15:55 enum_type_wrapper.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  8705 Dec 12 15:55 extension_dict.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 13821 Dec 12 15:55 field_mask.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   169 Dec 12 15:55 __init__.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  2398 Dec 12 15:55 message_listener.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 17337 Dec 12 15:55 _parameterized.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   488 Dec 12 15:55 python_edition_defaults.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 66069 Dec 12 15:55 python_message.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  5189 Dec 12 15:55 testing_refleaks.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 19957 Dec 12 15:55 type_checkers.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 31584 Dec 12 15:55 well_known_types.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  8267 Dec 12 15:55 wire_format.cpython-312.pyc
+
+/tmp/tmp.tXbOYgJTzP/google/protobuf/__pycache__:
+total 740
+-rw-rw-r-- 1 hyuse hyuse   1447 Dec 12 15:55 any.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   1829 Dec 12 15:55 any_pb2.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   2848 Dec 12 15:55 api_pb2.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  57797 Dec 12 15:55 descriptor.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   6750 Dec 12 15:55 descriptor_database.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 322905 Dec 12 15:55 descriptor_pb2.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  56444 Dec 12 15:55 descriptor_pool.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   3900 Dec 12 15:55 duration.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   1886 Dec 12 15:55 duration_pb2.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   1807 Dec 12 15:55 empty_pb2.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   1874 Dec 12 15:55 field_mask_pb2.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse    189 Dec 12 15:55 __init__.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  43098 Dec 12 15:55 json_format.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  15215 Dec 12 15:55 message.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   8703 Dec 12 15:55 message_factory.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   4448 Dec 12 15:55 proto_builder.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   4102 Dec 12 15:55 proto.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   3063 Dec 12 15:55 proto_json.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   2646 Dec 12 15:55 reflection.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   4196 Dec 12 15:55 runtime_version.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   9358 Dec 12 15:55 service.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  12433 Dec 12 15:55 service_reflection.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   1917 Dec 12 15:55 source_context_pb2.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   2790 Dec 12 15:55 struct_pb2.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   8644 Dec 12 15:55 symbol_database.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   4155 Dec 12 15:55 text_encoding.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  75265 Dec 12 15:55 text_format.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   4548 Dec 12 15:55 timestamp.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   1896 Dec 12 15:55 timestamp_pb2.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   4273 Dec 12 15:55 type_pb2.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   4328 Dec 12 15:55 unknown_fields.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   2870 Dec 12 15:55 wrappers_pb2.cpython-312.pyc
+
+/tmp/tmp.tXbOYgJTzP/google/protobuf/pyext:
+total 8
+-rw-rw-r-- 1 hyuse hyuse 1715 Dec 12 15:55 cpp_message.py
+-rw-rw-r-- 1 hyuse hyuse    0 Dec 12 15:55 __init__.py
+drwxrwxr-x 2 hyuse hyuse 4096 Dec 12 15:55 __pycache__
+
+/tmp/tmp.tXbOYgJTzP/google/protobuf/pyext/__pycache__:
+total 8
+-rw-rw-r-- 1 hyuse hyuse 1648 Dec 12 15:55 cpp_message.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  166 Dec 12 15:55 __init__.cpython-312.pyc
+
+/tmp/tmp.tXbOYgJTzP/google/protobuf/testdata:
+total 4
+-rw-rw-r-- 1 hyuse hyuse    0 Dec 12 15:55 __init__.py
+drwxrwxr-x 2 hyuse hyuse 4096 Dec 12 15:55 __pycache__
+
+/tmp/tmp.tXbOYgJTzP/google/protobuf/testdata/__pycache__:
+total 4
+-rw-rw-r-- 1 hyuse hyuse 169 Dec 12 15:55 __init__.cpython-312.pyc
+
+/tmp/tmp.tXbOYgJTzP/google/protobuf/util:
+total 4
+-rw-rw-r-- 1 hyuse hyuse    0 Dec 12 15:55 __init__.py
+drwxrwxr-x 2 hyuse hyuse 4096 Dec 12 15:55 __pycache__
+
+/tmp/tmp.tXbOYgJTzP/google/protobuf/util/__pycache__:
+total 4
+-rw-rw-r-- 1 hyuse hyuse 165 Dec 12 15:55 __init__.cpython-312.pyc
+
+/tmp/tmp.tXbOYgJTzP/google/_upb:
+total 384
+-rw-rw-r-- 1 hyuse hyuse 390920 Dec 12 15:55 _message.abi3.so
+
+/tmp/tmp.tXbOYgJTzP/importlib_metadata:
+total 88
+-rw-rw-r-- 1 hyuse hyuse  3784 Dec 12 15:55 _adapters.py
+-rw-rw-r-- 1 hyuse hyuse   760 Dec 12 15:55 _collections.py
+drwxrwxr-x 3 hyuse hyuse  4096 Dec 12 15:55 compat
+-rw-rw-r-- 1 hyuse hyuse  1313 Dec 12 15:55 _compat.py
+-rw-rw-r-- 1 hyuse hyuse   379 Dec 12 15:55 diagnose.py
+-rw-rw-r-- 1 hyuse hyuse  2895 Dec 12 15:55 _functools.py
+-rw-rw-r-- 1 hyuse hyuse 37062 Dec 12 15:55 __init__.py
+-rw-rw-r-- 1 hyuse hyuse  5351 Dec 12 15:55 _itertools.py
+-rw-rw-r-- 1 hyuse hyuse  1765 Dec 12 15:55 _meta.py
+drwxrwxr-x 2 hyuse hyuse  4096 Dec 12 15:55 __pycache__
+-rw-rw-r-- 1 hyuse hyuse     0 Dec 12 15:55 py.typed
+-rw-rw-r-- 1 hyuse hyuse  2166 Dec 12 15:55 _text.py
+-rw-rw-r-- 1 hyuse hyuse   367 Dec 12 15:55 _typing.py
+
+/tmp/tmp.tXbOYgJTzP/importlib_metadata/compat:
+total 12
+-rw-rw-r-- 1 hyuse hyuse    0 Dec 12 15:55 __init__.py
+-rw-rw-r-- 1 hyuse hyuse  608 Dec 12 15:55 py311.py
+-rw-rw-r-- 1 hyuse hyuse 1187 Dec 12 15:55 py39.py
+drwxrwxr-x 2 hyuse hyuse 4096 Dec 12 15:55 __pycache__
+
+/tmp/tmp.tXbOYgJTzP/importlib_metadata/compat/__pycache__:
+total 12
+-rw-rw-r-- 1 hyuse hyuse  170 Dec 12 15:55 __init__.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 1239 Dec 12 15:55 py311.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 1676 Dec 12 15:55 py39.cpython-312.pyc
+
+/tmp/tmp.tXbOYgJTzP/importlib_metadata/__pycache__:
+total 100
+-rw-rw-r-- 1 hyuse hyuse  5895 Dec 12 15:55 _adapters.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  1949 Dec 12 15:55 _collections.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  2236 Dec 12 15:55 _compat.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  1166 Dec 12 15:55 diagnose.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  3457 Dec 12 15:55 _functools.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 56919 Dec 12 15:55 __init__.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  6468 Dec 12 15:55 _itertools.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  3528 Dec 12 15:55 _meta.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  3858 Dec 12 15:55 _text.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   367 Dec 12 15:55 _typing.cpython-312.pyc
+
+/tmp/tmp.tXbOYgJTzP/importlib_metadata-8.7.0.dist-info:
+total 28
+-rw-rw-r-- 1 hyuse hyuse    4 Dec 12 15:55 INSTALLER
+drwxrwxr-x 2 hyuse hyuse 4096 Dec 12 15:55 licenses
+-rw-rw-r-- 1 hyuse hyuse 4760 Dec 12 15:55 METADATA
+-rw-rw-r-- 1 hyuse hyuse 2572 Dec 12 15:55 RECORD
+-rw-rw-r-- 1 hyuse hyuse   19 Dec 12 15:55 top_level.txt
+-rw-rw-r-- 1 hyuse hyuse   91 Dec 12 15:55 WHEEL
+
+/tmp/tmp.tXbOYgJTzP/importlib_metadata-8.7.0.dist-info/licenses:
+total 12
+-rw-rw-r-- 1 hyuse hyuse 11358 Dec 12 15:55 LICENSE
+
+/tmp/tmp.tXbOYgJTzP/jsonref-1.1.0.dist-info:
+total 20
+-rw-rw-r-- 1 hyuse hyuse    4 Dec 12 15:55 INSTALLER
+drwxrwxr-x 2 hyuse hyuse 4096 Dec 12 15:55 licenses
+-rw-rw-r-- 1 hyuse hyuse 2722 Dec 12 15:55 METADATA
+-rw-rw-r-- 1 hyuse hyuse  616 Dec 12 15:55 RECORD
+-rw-rw-r-- 1 hyuse hyuse   87 Dec 12 15:55 WHEEL
+
+/tmp/tmp.tXbOYgJTzP/jsonref-1.1.0.dist-info/licenses:
+total 4
+-rw-rw-r-- 1 hyuse hyuse 1074 Dec 12 15:55 LICENSE
+
+/tmp/tmp.tXbOYgJTzP/opentelemetry:
+total 48
+drwxrwxr-x 3 hyuse hyuse 4096 Dec 12 15:55 attributes
+drwxrwxr-x 4 hyuse hyuse 4096 Dec 12 15:55 baggage
+drwxrwxr-x 3 hyuse hyuse 4096 Dec 12 15:55 context
+drwxrwxr-x 3 hyuse hyuse 4096 Dec 12 15:55 environment_variables
+drwxrwxr-x 3 hyuse hyuse 4096 Dec 12 15:55 _events
+drwxrwxr-x 5 hyuse hyuse 4096 Dec 12 15:55 _logs
+drwxrwxr-x 4 hyuse hyuse 4096 Dec 12 15:55 metrics
+drwxrwxr-x 3 hyuse hyuse 4096 Dec 12 15:55 propagate
+drwxrwxr-x 3 hyuse hyuse 4096 Dec 12 15:55 propagators
+-rw-rw-r-- 1 hyuse hyuse    0 Dec 12 15:55 py.typed
+drwxrwxr-x 4 hyuse hyuse 4096 Dec 12 15:55 trace
+drwxrwxr-x 3 hyuse hyuse 4096 Dec 12 15:55 util
+drwxrwxr-x 3 hyuse hyuse 4096 Dec 12 15:55 version
+
+/tmp/tmp.tXbOYgJTzP/opentelemetry/attributes:
+total 16
+-rw-rw-r-- 1 hyuse hyuse 11432 Dec 12 15:55 __init__.py
+drwxrwxr-x 2 hyuse hyuse  4096 Dec 12 15:55 __pycache__
+-rw-rw-r-- 1 hyuse hyuse     0 Dec 12 15:55 py.typed
+
+/tmp/tmp.tXbOYgJTzP/opentelemetry/attributes/__pycache__:
+total 12
+-rw-rw-r-- 1 hyuse hyuse 11096 Dec 12 15:55 __init__.cpython-312.pyc
+
+/tmp/tmp.tXbOYgJTzP/opentelemetry/baggage:
+total 12
+-rw-rw-r-- 1 hyuse hyuse 4027 Dec 12 15:55 __init__.py
+drwxrwxr-x 3 hyuse hyuse 4096 Dec 12 15:55 propagation
+drwxrwxr-x 2 hyuse hyuse 4096 Dec 12 15:55 __pycache__
+-rw-rw-r-- 1 hyuse hyuse    0 Dec 12 15:55 py.typed
+
+/tmp/tmp.tXbOYgJTzP/opentelemetry/baggage/propagation:
+total 12
+-rw-rw-r-- 1 hyuse hyuse 4687 Dec 12 15:55 __init__.py
+drwxrwxr-x 2 hyuse hyuse 4096 Dec 12 15:55 __pycache__
+
+/tmp/tmp.tXbOYgJTzP/opentelemetry/baggage/propagation/__pycache__:
+total 8
+-rw-rw-r-- 1 hyuse hyuse 5476 Dec 12 15:55 __init__.cpython-312.pyc
+
+/tmp/tmp.tXbOYgJTzP/opentelemetry/baggage/__pycache__:
+total 8
+-rw-rw-r-- 1 hyuse hyuse 4848 Dec 12 15:55 __init__.cpython-312.pyc
+
+/tmp/tmp.tXbOYgJTzP/opentelemetry/context:
+total 20
+-rw-rw-r-- 1 hyuse hyuse 1714 Dec 12 15:55 context.py
+-rw-rw-r-- 1 hyuse hyuse 1829 Dec 12 15:55 contextvars_context.py
+-rw-rw-r-- 1 hyuse hyuse 5580 Dec 12 15:55 __init__.py
+drwxrwxr-x 2 hyuse hyuse 4096 Dec 12 15:55 __pycache__
+-rw-rw-r-- 1 hyuse hyuse    0 Dec 12 15:55 py.typed
+
+/tmp/tmp.tXbOYgJTzP/opentelemetry/context/__pycache__:
+total 16
+-rw-rw-r-- 1 hyuse hyuse 2079 Dec 12 15:55 context.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 2176 Dec 12 15:55 contextvars_context.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 5499 Dec 12 15:55 __init__.cpython-312.pyc
+
+/tmp/tmp.tXbOYgJTzP/opentelemetry/environment_variables:
+total 8
+-rw-rw-r-- 1 hyuse hyuse 2495 Dec 12 15:55 __init__.py
+drwxrwxr-x 2 hyuse hyuse 4096 Dec 12 15:55 __pycache__
+-rw-rw-r-- 1 hyuse hyuse    0 Dec 12 15:55 py.typed
+
+/tmp/tmp.tXbOYgJTzP/opentelemetry/environment_variables/__pycache__:
+total 4
+-rw-rw-r-- 1 hyuse hyuse 723 Dec 12 15:55 __init__.cpython-312.pyc
+
+/tmp/tmp.tXbOYgJTzP/opentelemetry/_events:
+total 16
+-rw-rw-r-- 1 hyuse hyuse 8371 Dec 12 15:55 __init__.py
+drwxrwxr-x 2 hyuse hyuse 4096 Dec 12 15:55 __pycache__
+-rw-rw-r-- 1 hyuse hyuse    0 Dec 12 15:55 py.typed
+
+/tmp/tmp.tXbOYgJTzP/opentelemetry/_events/__pycache__:
+total 12
+-rw-rw-r-- 1 hyuse hyuse 9744 Dec 12 15:55 __init__.cpython-312.pyc
+
+/tmp/tmp.tXbOYgJTzP/opentelemetry/_logs:
+total 16
+-rw-rw-r-- 1 hyuse hyuse 1874 Dec 12 15:55 __init__.py
+drwxrwxr-x 3 hyuse hyuse 4096 Dec 12 15:55 _internal
+drwxrwxr-x 2 hyuse hyuse 4096 Dec 12 15:55 __pycache__
+-rw-rw-r-- 1 hyuse hyuse    0 Dec 12 15:55 py.typed
+drwxrwxr-x 3 hyuse hyuse 4096 Dec 12 15:55 severity
+
+/tmp/tmp.tXbOYgJTzP/opentelemetry/_logs/_internal:
+total 20
+-rw-rw-r-- 1 hyuse hyuse 14810 Dec 12 15:55 __init__.py
+drwxrwxr-x 2 hyuse hyuse  4096 Dec 12 15:55 __pycache__
+
+/tmp/tmp.tXbOYgJTzP/opentelemetry/_logs/_internal/__pycache__:
+total 16
+-rw-rw-r-- 1 hyuse hyuse 15639 Dec 12 15:55 __init__.cpython-312.pyc
+
+/tmp/tmp.tXbOYgJTzP/opentelemetry/_logs/__pycache__:
+total 4
+-rw-rw-r-- 1 hyuse hyuse 1400 Dec 12 15:55 __init__.cpython-312.pyc
+
+/tmp/tmp.tXbOYgJTzP/opentelemetry/_logs/severity:
+total 8
+-rw-rw-r-- 1 hyuse hyuse 1515 Dec 12 15:55 __init__.py
+drwxrwxr-x 2 hyuse hyuse 4096 Dec 12 15:55 __pycache__
+
+/tmp/tmp.tXbOYgJTzP/opentelemetry/_logs/severity/__pycache__:
+total 4
+-rw-rw-r-- 1 hyuse hyuse 1460 Dec 12 15:55 __init__.cpython-312.pyc
+
+/tmp/tmp.tXbOYgJTzP/opentelemetry/metrics:
+total 12
+-rw-rw-r-- 1 hyuse hyuse 3576 Dec 12 15:55 __init__.py
+drwxrwxr-x 3 hyuse hyuse 4096 Dec 12 15:55 _internal
+drwxrwxr-x 2 hyuse hyuse 4096 Dec 12 15:55 __pycache__
+-rw-rw-r-- 1 hyuse hyuse    0 Dec 12 15:55 py.typed
+
+/tmp/tmp.tXbOYgJTzP/opentelemetry/metrics/_internal:
+total 56
+-rw-rw-r-- 1 hyuse hyuse 30723 Dec 12 15:55 __init__.py
+-rw-rw-r-- 1 hyuse hyuse 14790 Dec 12 15:55 instrument.py
+-rw-rw-r-- 1 hyuse hyuse  1945 Dec 12 15:55 observation.py
+drwxrwxr-x 2 hyuse hyuse  4096 Dec 12 15:55 __pycache__
+
+/tmp/tmp.tXbOYgJTzP/opentelemetry/metrics/_internal/__pycache__:
+total 64
+-rw-rw-r-- 1 hyuse hyuse 33221 Dec 12 15:55 __init__.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 20971 Dec 12 15:55 instrument.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  2647 Dec 12 15:55 observation.cpython-312.pyc
+
+/tmp/tmp.tXbOYgJTzP/opentelemetry/metrics/__pycache__:
+total 4
+-rw-rw-r-- 1 hyuse hyuse 2490 Dec 12 15:55 __init__.cpython-312.pyc
+
+/tmp/tmp.tXbOYgJTzP/opentelemetry/propagate:
+total 12
+-rw-rw-r-- 1 hyuse hyuse 5930 Dec 12 15:55 __init__.py
+drwxrwxr-x 2 hyuse hyuse 4096 Dec 12 15:55 __pycache__
+-rw-rw-r-- 1 hyuse hyuse    0 Dec 12 15:55 py.typed
+
+/tmp/tmp.tXbOYgJTzP/opentelemetry/propagate/__pycache__:
+total 8
+-rw-rw-r-- 1 hyuse hyuse 6250 Dec 12 15:55 __init__.cpython-312.pyc
+
+/tmp/tmp.tXbOYgJTzP/opentelemetry/propagators:
+total 16
+-rw-rw-r-- 1 hyuse hyuse 3261 Dec 12 15:55 composite.py
+drwxrwxr-x 2 hyuse hyuse 4096 Dec 12 15:55 __pycache__
+-rw-rw-r-- 1 hyuse hyuse    0 Dec 12 15:55 py.typed
+-rw-rw-r-- 1 hyuse hyuse 6642 Dec 12 15:55 textmap.py
+
+/tmp/tmp.tXbOYgJTzP/opentelemetry/propagators/__pycache__:
+total 16
+-rw-rw-r-- 1 hyuse hyuse 4038 Dec 12 15:55 composite.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 8613 Dec 12 15:55 textmap.cpython-312.pyc
+
+/tmp/tmp.tXbOYgJTzP/opentelemetry/trace:
+total 56
+-rw-rw-r-- 1 hyuse hyuse 22925 Dec 12 15:55 __init__.py
+drwxrwxr-x 3 hyuse hyuse  4096 Dec 12 15:55 propagation
+drwxrwxr-x 2 hyuse hyuse  4096 Dec 12 15:55 __pycache__
+-rw-rw-r-- 1 hyuse hyuse     0 Dec 12 15:55 py.typed
+-rw-rw-r-- 1 hyuse hyuse 19612 Dec 12 15:55 span.py
+-rw-rw-r-- 1 hyuse hyuse  2539 Dec 12 15:55 status.py
+
+/tmp/tmp.tXbOYgJTzP/opentelemetry/trace/propagation:
+total 16
+-rw-rw-r-- 1 hyuse hyuse 1684 Dec 12 15:55 __init__.py
+drwxrwxr-x 2 hyuse hyuse 4096 Dec 12 15:55 __pycache__
+-rw-rw-r-- 1 hyuse hyuse 4178 Dec 12 15:55 tracecontext.py
+
+/tmp/tmp.tXbOYgJTzP/opentelemetry/trace/propagation/__pycache__:
+total 12
+-rw-rw-r-- 1 hyuse hyuse 1564 Dec 12 15:55 __init__.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 4981 Dec 12 15:55 tracecontext.cpython-312.pyc
+
+/tmp/tmp.tXbOYgJTzP/opentelemetry/trace/__pycache__:
+total 60
+-rw-rw-r-- 1 hyuse hyuse 24653 Dec 12 15:55 __init__.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 26570 Dec 12 15:55 span.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  2933 Dec 12 15:55 status.cpython-312.pyc
+
+/tmp/tmp.tXbOYgJTzP/opentelemetry/util:
+total 32
+-rw-rw-r-- 1 hyuse hyuse 3472 Dec 12 15:55 _decorator.py
+-rw-rw-r-- 1 hyuse hyuse 1547 Dec 12 15:55 _importlib_metadata.py
+-rw-rw-r-- 1 hyuse hyuse 1440 Dec 12 15:55 _once.py
+-rw-rw-r-- 1 hyuse hyuse 1729 Dec 12 15:55 _providers.py
+drwxrwxr-x 2 hyuse hyuse 4096 Dec 12 15:55 __pycache__
+-rw-rw-r-- 1 hyuse hyuse    0 Dec 12 15:55 py.typed
+-rw-rw-r-- 1 hyuse hyuse 4697 Dec 12 15:55 re.py
+-rw-rw-r-- 1 hyuse hyuse 1640 Dec 12 15:55 types.py
+
+/tmp/tmp.tXbOYgJTzP/opentelemetry/util/__pycache__:
+total 24
+-rw-rw-r-- 1 hyuse hyuse 3718 Dec 12 15:55 _decorator.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 1075 Dec 12 15:55 _importlib_metadata.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 1443 Dec 12 15:55 _once.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 1454 Dec 12 15:55 _providers.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 3773 Dec 12 15:55 re.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  904 Dec 12 15:55 types.cpython-312.pyc
+
+/tmp/tmp.tXbOYgJTzP/opentelemetry/version:
+total 8
+-rw-rw-r-- 1 hyuse hyuse  608 Dec 12 15:55 __init__.py
+drwxrwxr-x 2 hyuse hyuse 4096 Dec 12 15:55 __pycache__
+-rw-rw-r-- 1 hyuse hyuse    0 Dec 12 15:55 py.typed
+
+/tmp/tmp.tXbOYgJTzP/opentelemetry/version/__pycache__:
+total 4
+-rw-rw-r-- 1 hyuse hyuse 195 Dec 12 15:55 __init__.cpython-312.pyc
+
+/tmp/tmp.tXbOYgJTzP/opentelemetry_api-1.39.1.dist-info:
+total 28
+-rw-rw-r-- 1 hyuse hyuse  573 Dec 12 15:55 entry_points.txt
+-rw-rw-r-- 1 hyuse hyuse    4 Dec 12 15:55 INSTALLER
+drwxrwxr-x 2 hyuse hyuse 4096 Dec 12 15:55 licenses
+-rw-rw-r-- 1 hyuse hyuse 1455 Dec 12 15:55 METADATA
+-rw-rw-r-- 1 hyuse hyuse 6455 Dec 12 15:55 RECORD
+-rw-rw-r-- 1 hyuse hyuse   87 Dec 12 15:55 WHEEL
+
+/tmp/tmp.tXbOYgJTzP/opentelemetry_api-1.39.1.dist-info/licenses:
+total 12
+-rw-rw-r-- 1 hyuse hyuse 11357 Dec 12 15:55 LICENSE
+
+/tmp/tmp.tXbOYgJTzP/PIL:
+total 5556
+-rwxrwxr-x 1 hyuse hyuse   87889 Dec 12 15:55 _avif.cpython-312-x86_64-linux-gnu.so
+-rw-rw-r-- 1 hyuse hyuse    8994 Dec 12 15:55 AvifImagePlugin.py
+-rw-rw-r-- 1 hyuse hyuse      63 Dec 12 15:55 _avif.pyi
+-rw-rw-r-- 1 hyuse hyuse    3285 Dec 12 15:55 BdfFontFile.py
+-rw-rw-r-- 1 hyuse hyuse    2550 Dec 12 15:55 _binary.py
+-rw-rw-r-- 1 hyuse hyuse   16533 Dec 12 15:55 BlpImagePlugin.py
+-rw-rw-r-- 1 hyuse hyuse   19855 Dec 12 15:55 BmpImagePlugin.py
+-rw-rw-r-- 1 hyuse hyuse    1730 Dec 12 15:55 BufrStubImagePlugin.py
+-rw-rw-r-- 1 hyuse hyuse    4604 Dec 12 15:55 ContainerIO.py
+-rw-rw-r-- 1 hyuse hyuse    1791 Dec 12 15:55 CurImagePlugin.py
+-rw-rw-r-- 1 hyuse hyuse    2145 Dec 12 15:55 DcxImagePlugin.py
+-rw-rw-r-- 1 hyuse hyuse   18906 Dec 12 15:55 DdsImagePlugin.py
+-rw-rw-r-- 1 hyuse hyuse    1970 Dec 12 15:55 _deprecate.py
+-rw-rw-r-- 1 hyuse hyuse   16552 Dec 12 15:55 EpsImagePlugin.py
+-rw-rw-r-- 1 hyuse hyuse    9931 Dec 12 15:55 ExifTags.py
+-rw-rw-r-- 1 hyuse hyuse   10775 Dec 12 15:55 features.py
+-rw-rw-r-- 1 hyuse hyuse    4644 Dec 12 15:55 FitsImagePlugin.py
+-rw-rw-r-- 1 hyuse hyuse    4929 Dec 12 15:55 FliImagePlugin.py
+-rw-rw-r-- 1 hyuse hyuse    3577 Dec 12 15:55 FontFile.py
+-rw-rw-r-- 1 hyuse hyuse    7293 Dec 12 15:55 FpxImagePlugin.py
+-rw-rw-r-- 1 hyuse hyuse    3535 Dec 12 15:55 FtexImagePlugin.py
+-rw-rw-r-- 1 hyuse hyuse    2979 Dec 12 15:55 GbrImagePlugin.py
+-rw-rw-r-- 1 hyuse hyuse    2788 Dec 12 15:55 GdImageFile.py
+-rw-rw-r-- 1 hyuse hyuse   42213 Dec 12 15:55 GifImagePlugin.py
+-rw-rw-r-- 1 hyuse hyuse    3982 Dec 12 15:55 GimpGradientFile.py
+-rw-rw-r-- 1 hyuse hyuse    1860 Dec 12 15:55 GimpPaletteFile.py
+-rw-rw-r-- 1 hyuse hyuse    1759 Dec 12 15:55 GribStubImagePlugin.py
+-rw-rw-r-- 1 hyuse hyuse    1741 Dec 12 15:55 Hdf5StubImagePlugin.py
+-rw-rw-r-- 1 hyuse hyuse   12405 Dec 12 15:55 IcnsImagePlugin.py
+-rw-rw-r-- 1 hyuse hyuse   12491 Dec 12 15:55 IcoImagePlugin.py
+-rw-rw-r-- 1 hyuse hyuse    7946 Dec 12 15:55 ImageChops.py
+-rw-rw-r-- 1 hyuse hyuse   40676 Dec 12 15:55 ImageCms.py
+-rw-rw-r-- 1 hyuse hyuse    9441 Dec 12 15:55 ImageColor.py
+-rw-rw-r-- 1 hyuse hyuse    7227 Dec 12 15:55 ImageDraw2.py
+-rw-rw-r-- 1 hyuse hyuse   36287 Dec 12 15:55 ImageDraw.py
+-rw-rw-r-- 1 hyuse hyuse    3627 Dec 12 15:55 ImageEnhance.py
+-rw-rw-r-- 1 hyuse hyuse   29600 Dec 12 15:55 ImageFile.py
+-rw-rw-r-- 1 hyuse hyuse   18729 Dec 12 15:55 ImageFilter.py
+-rw-rw-r-- 1 hyuse hyuse   63101 Dec 12 15:55 ImageFont.py
+-rw-rw-r-- 1 hyuse hyuse    6471 Dec 12 15:55 ImageGrab.py
+-rw-rw-r-- 1 hyuse hyuse   10369 Dec 12 15:55 ImageMath.py
+-rw-rw-r-- 1 hyuse hyuse    2395 Dec 12 15:55 ImageMode.py
+-rw-rw-r-- 1 hyuse hyuse    8562 Dec 12 15:55 ImageMorph.py
+-rw-rw-r-- 1 hyuse hyuse   25567 Dec 12 15:55 ImageOps.py
+-rw-rw-r-- 1 hyuse hyuse    9009 Dec 12 15:55 ImagePalette.py
+-rw-rw-r-- 1 hyuse hyuse     371 Dec 12 15:55 ImagePath.py
+-rw-rw-r-- 1 hyuse hyuse  148085 Dec 12 15:55 Image.py
+-rw-rw-r-- 1 hyuse hyuse    6684 Dec 12 15:55 ImageQt.py
+-rw-rw-r-- 1 hyuse hyuse    2253 Dec 12 15:55 ImageSequence.py
+-rw-rw-r-- 1 hyuse hyuse   10106 Dec 12 15:55 ImageShow.py
+-rw-rw-r-- 1 hyuse hyuse    5495 Dec 12 15:55 ImageStat.py
+-rw-rw-r-- 1 hyuse hyuse   12103 Dec 12 15:55 ImageText.py
+-rw-rw-r-- 1 hyuse hyuse    8132 Dec 12 15:55 ImageTk.py
+-rw-rw-r-- 1 hyuse hyuse    3916 Dec 12 15:55 ImageTransform.py
+-rw-rw-r-- 1 hyuse hyuse    8085 Dec 12 15:55 ImageWin.py
+-rwxrwxr-x 1 hyuse hyuse  157841 Dec 12 15:55 _imagingcms.cpython-312-x86_64-linux-gnu.so
+-rw-rw-r-- 1 hyuse hyuse    4433 Dec 12 15:55 _imagingcms.pyi
+-rwxrwxr-x 1 hyuse hyuse 3353449 Dec 12 15:55 _imaging.cpython-312-x86_64-linux-gnu.so
+-rwxrwxr-x 1 hyuse hyuse  322977 Dec 12 15:55 _imagingft.cpython-312-x86_64-linux-gnu.so
+-rw-rw-r-- 1 hyuse hyuse    1833 Dec 12 15:55 _imagingft.pyi
+-rwxrwxr-x 1 hyuse hyuse  167584 Dec 12 15:55 _imagingmath.cpython-312-x86_64-linux-gnu.so
+-rw-rw-r-- 1 hyuse hyuse      63 Dec 12 15:55 _imagingmath.pyi
+-rwxrwxr-x 1 hyuse hyuse   37088 Dec 12 15:55 _imagingmorph.cpython-312-x86_64-linux-gnu.so
+-rw-rw-r-- 1 hyuse hyuse      63 Dec 12 15:55 _imagingmorph.pyi
+-rw-rw-r-- 1 hyuse hyuse     868 Dec 12 15:55 _imaging.pyi
+-rwxrwxr-x 1 hyuse hyuse   47048 Dec 12 15:55 _imagingtk.cpython-312-x86_64-linux-gnu.so
+-rw-rw-r-- 1 hyuse hyuse      63 Dec 12 15:55 _imagingtk.pyi
+-rw-rw-r-- 1 hyuse hyuse   11567 Dec 12 15:55 ImImagePlugin.py
+-rw-rw-r-- 1 hyuse hyuse    2665 Dec 12 15:55 ImtImagePlugin.py
+-rw-rw-r-- 1 hyuse hyuse    2031 Dec 12 15:55 __init__.py
+-rw-rw-r-- 1 hyuse hyuse    6444 Dec 12 15:55 IptcImagePlugin.py
+-rw-rw-r-- 1 hyuse hyuse   13932 Dec 12 15:55 Jpeg2KImagePlugin.py
+-rw-rw-r-- 1 hyuse hyuse   31318 Dec 12 15:55 JpegImagePlugin.py
+-rw-rw-r-- 1 hyuse hyuse   12379 Dec 12 15:55 JpegPresets.py
+-rw-rw-r-- 1 hyuse hyuse     133 Dec 12 15:55 __main__.py
+-rw-rw-r-- 1 hyuse hyuse    1877 Dec 12 15:55 McIdasImagePlugin.py
+-rw-rw-r-- 1 hyuse hyuse    2564 Dec 12 15:55 MicImagePlugin.py
+-rw-rw-r-- 1 hyuse hyuse    2010 Dec 12 15:55 MpegImagePlugin.py
+-rw-rw-r-- 1 hyuse hyuse    6722 Dec 12 15:55 MpoImagePlugin.py
+-rw-rw-r-- 1 hyuse hyuse    5892 Dec 12 15:55 MspImagePlugin.py
+-rw-rw-r-- 1 hyuse hyuse    1216 Dec 12 15:55 PaletteFile.py
+-rw-rw-r-- 1 hyuse hyuse    8748 Dec 12 15:55 PalmImagePlugin.py
+-rw-rw-r-- 1 hyuse hyuse    1774 Dec 12 15:55 PcdImagePlugin.py
+-rw-rw-r-- 1 hyuse hyuse    7223 Dec 12 15:55 PcfFontFile.py
+-rw-rw-r-- 1 hyuse hyuse    6245 Dec 12 15:55 PcxImagePlugin.py
+-rw-rw-r-- 1 hyuse hyuse    9321 Dec 12 15:55 PdfImagePlugin.py
+-rw-rw-r-- 1 hyuse hyuse   37996 Dec 12 15:55 PdfParser.py
+-rw-rw-r-- 1 hyuse hyuse    1758 Dec 12 15:55 PixarImagePlugin.py
+-rw-rw-r-- 1 hyuse hyuse   51144 Dec 12 15:55 PngImagePlugin.py
+-rw-rw-r-- 1 hyuse hyuse   12391 Dec 12 15:55 PpmImagePlugin.py
+-rw-rw-r-- 1 hyuse hyuse    8685 Dec 12 15:55 PsdImagePlugin.py
+-rw-rw-r-- 1 hyuse hyuse    6918 Dec 12 15:55 PSDraw.py
+drwxrwxr-x 2 hyuse hyuse    4096 Dec 12 15:55 __pycache__
+-rw-rw-r-- 1 hyuse hyuse       0 Dec 12 15:55 py.typed
+-rw-rw-r-- 1 hyuse hyuse    8572 Dec 12 15:55 QoiImagePlugin.py
+-rw-rw-r-- 1 hyuse hyuse     100 Dec 12 15:55 report.py
+-rw-rw-r-- 1 hyuse hyuse    6389 Dec 12 15:55 SgiImagePlugin.py
+-rw-rw-r-- 1 hyuse hyuse   10249 Dec 12 15:55 SpiderImagePlugin.py
+-rw-rw-r-- 1 hyuse hyuse    4589 Dec 12 15:55 SunImagePlugin.py
+-rw-rw-r-- 1 hyuse hyuse    1442 Dec 12 15:55 TarIO.py
+-rw-rw-r-- 1 hyuse hyuse    6980 Dec 12 15:55 TgaImagePlugin.py
+-rw-rw-r-- 1 hyuse hyuse   85002 Dec 12 15:55 TiffImagePlugin.py
+-rw-rw-r-- 1 hyuse hyuse   17251 Dec 12 15:55 TiffTags.py
+-rw-rw-r-- 1 hyuse hyuse     538 Dec 12 15:55 _tkinter_finder.py
+-rw-rw-r-- 1 hyuse hyuse     919 Dec 12 15:55 _typing.py
+-rw-rw-r-- 1 hyuse hyuse     684 Dec 12 15:55 _util.py
+-rw-rw-r-- 1 hyuse hyuse      87 Dec 12 15:55 _version.py
+-rw-rw-r-- 1 hyuse hyuse    5687 Dec 12 15:55 WalImageFile.py
+-rwxrwxr-x 1 hyuse hyuse  108849 Dec 12 15:55 _webp.cpython-312-x86_64-linux-gnu.so
+-rw-rw-r-- 1 hyuse hyuse   10054 Dec 12 15:55 WebPImagePlugin.py
+-rw-rw-r-- 1 hyuse hyuse      63 Dec 12 15:55 _webp.pyi
+-rw-rw-r-- 1 hyuse hyuse    5244 Dec 12 15:55 WmfImagePlugin.py
+-rw-rw-r-- 1 hyuse hyuse    2669 Dec 12 15:55 XbmImagePlugin.py
+-rw-rw-r-- 1 hyuse hyuse    4400 Dec 12 15:55 XpmImagePlugin.py
+-rw-rw-r-- 1 hyuse hyuse    2115 Dec 12 15:55 XVThumbImagePlugin.py
+
+/tmp/tmp.tXbOYgJTzP/PIL/__pycache__:
+total 1492
+-rw-rw-r-- 1 hyuse hyuse  11504 Dec 12 15:55 AvifImagePlugin.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   4184 Dec 12 15:55 BdfFontFile.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   3398 Dec 12 15:55 _binary.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  24058 Dec 12 15:55 BlpImagePlugin.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  18026 Dec 12 15:55 BmpImagePlugin.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   2631 Dec 12 15:55 BufrStubImagePlugin.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   6981 Dec 12 15:55 ContainerIO.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   2315 Dec 12 15:55 CurImagePlugin.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   2856 Dec 12 15:55 DcxImagePlugin.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  24395 Dec 12 15:55 DdsImagePlugin.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   2472 Dec 12 15:55 _deprecate.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  15918 Dec 12 15:55 EpsImagePlugin.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  11522 Dec 12 15:55 ExifTags.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  13476 Dec 12 15:55 features.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   6002 Dec 12 15:55 FitsImagePlugin.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   7140 Dec 12 15:55 FliImagePlugin.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   4480 Dec 12 15:55 FontFile.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   7685 Dec 12 15:55 FpxImagePlugin.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   5272 Dec 12 15:55 FtexImagePlugin.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   3649 Dec 12 15:55 GbrImagePlugin.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   3382 Dec 12 15:55 GdImageFile.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  45481 Dec 12 15:55 GifImagePlugin.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   5503 Dec 12 15:55 GimpGradientFile.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   2711 Dec 12 15:55 GimpPaletteFile.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   2719 Dec 12 15:55 GribStubImagePlugin.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   2637 Dec 12 15:55 Hdf5StubImagePlugin.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  16805 Dec 12 15:55 IcnsImagePlugin.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  15262 Dec 12 15:55 IcoImagePlugin.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  11201 Dec 12 15:55 ImageChops.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  42581 Dec 12 15:55 ImageCms.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  12450 Dec 12 15:55 ImageColor.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 174819 Dec 12 15:55 Image.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   9758 Dec 12 15:55 ImageDraw2.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  38600 Dec 12 15:55 ImageDraw.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   5363 Dec 12 15:55 ImageEnhance.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  35604 Dec 12 15:55 ImageFile.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  23132 Dec 12 15:55 ImageFilter.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  67958 Dec 12 15:55 ImageFont.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   6955 Dec 12 15:55 ImageGrab.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  14420 Dec 12 15:55 ImageMath.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   2545 Dec 12 15:55 ImageMode.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  11342 Dec 12 15:55 ImageMorph.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  30357 Dec 12 15:55 ImageOps.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  12131 Dec 12 15:55 ImagePalette.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse    311 Dec 12 15:55 ImagePath.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   7988 Dec 12 15:55 ImageQt.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   3378 Dec 12 15:55 ImageSequence.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  13839 Dec 12 15:55 ImageShow.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   7528 Dec 12 15:55 ImageStat.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  12631 Dec 12 15:55 ImageText.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   9339 Dec 12 15:55 ImageTk.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   5344 Dec 12 15:55 ImageTransform.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  11824 Dec 12 15:55 ImageWin.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  13063 Dec 12 15:55 ImImagePlugin.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   2510 Dec 12 15:55 ImtImagePlugin.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   2007 Dec 12 15:55 __init__.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   8054 Dec 12 15:55 IptcImagePlugin.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  18234 Dec 12 15:55 Jpeg2KImagePlugin.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  33393 Dec 12 15:55 JpegImagePlugin.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   8090 Dec 12 15:55 JpegPresets.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse    355 Dec 12 15:55 __main__.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   2188 Dec 12 15:55 McIdasImagePlugin.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   3629 Dec 12 15:55 MicImagePlugin.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   3590 Dec 12 15:55 MpegImagePlugin.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   8748 Dec 12 15:55 MpoImagePlugin.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   5958 Dec 12 15:55 MspImagePlugin.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   1893 Dec 12 15:55 PaletteFile.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   9128 Dec 12 15:55 PalmImagePlugin.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   2434 Dec 12 15:55 PcdImagePlugin.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   9974 Dec 12 15:55 PcfFontFile.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   7370 Dec 12 15:55 PcxImagePlugin.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   9707 Dec 12 15:55 PdfImagePlugin.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  52819 Dec 12 15:55 PdfParser.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   1928 Dec 12 15:55 PixarImagePlugin.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  62329 Dec 12 15:55 PngImagePlugin.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  14158 Dec 12 15:55 PpmImagePlugin.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  11009 Dec 12 15:55 PsdImagePlugin.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   7907 Dec 12 15:55 PSDraw.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  11282 Dec 12 15:55 QoiImagePlugin.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse    289 Dec 12 15:55 report.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   7991 Dec 12 15:55 SgiImagePlugin.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  12438 Dec 12 15:55 SpiderImagePlugin.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   3382 Dec 12 15:55 SunImagePlugin.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   2004 Dec 12 15:55 TarIO.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   8058 Dec 12 15:55 TgaImagePlugin.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 101720 Dec 12 15:55 TiffImagePlugin.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  18924 Dec 12 15:55 TiffTags.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse    722 Dec 12 15:55 _tkinter_finder.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   1586 Dec 12 15:55 _typing.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   1542 Dec 12 15:55 _util.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse    227 Dec 12 15:55 _version.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   4056 Dec 12 15:55 WalImageFile.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  13131 Dec 12 15:55 WebPImagePlugin.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   6341 Dec 12 15:55 WmfImagePlugin.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   4071 Dec 12 15:55 XbmImagePlugin.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   6121 Dec 12 15:55 XpmImagePlugin.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   2594 Dec 12 15:55 XVThumbImagePlugin.cpython-312.pyc
+
+/tmp/tmp.tXbOYgJTzP/pillow-12.0.0.dist-info:
+total 48
+-rw-rw-r-- 1 hyuse hyuse     4 Dec 12 15:55 INSTALLER
+drwxrwxr-x 2 hyuse hyuse  4096 Dec 12 15:55 licenses
+-rw-rw-r-- 1 hyuse hyuse  8808 Dec 12 15:55 METADATA
+-rw-rw-r-- 1 hyuse hyuse 16018 Dec 12 15:55 RECORD
+-rw-rw-r-- 1 hyuse hyuse     4 Dec 12 15:55 top_level.txt
+-rw-rw-r-- 1 hyuse hyuse   152 Dec 12 15:55 WHEEL
+-rw-rw-r-- 1 hyuse hyuse     1 Dec 12 15:55 zip-safe
+
+/tmp/tmp.tXbOYgJTzP/pillow-12.0.0.dist-info/licenses:
+total 68
+-rw-rw-r-- 1 hyuse hyuse 68061 Dec 12 15:55 LICENSE
+
+/tmp/tmp.tXbOYgJTzP/pillow.libs:
+total 13652
+-rwxrwxr-x 1 hyuse hyuse 5142057 Dec 12 15:55 libavif-01e67780.so.16.3.0
+-rwxrwxr-x 1 hyuse hyuse  144425 Dec 12 15:55 libbrotlicommon-c55a5f7a.so.1.1.0
+-rwxrwxr-x 1 hyuse hyuse   62337 Dec 12 15:55 libbrotlidec-2ced2f3a.so.1.1.0
+-rwxrwxr-x 1 hyuse hyuse 1463609 Dec 12 15:55 libfreetype-5bb46249.so.6.20.4
+-rwxrwxr-x 1 hyuse hyuse  941033 Dec 12 15:55 libharfbuzz-525aa570.so.0.61210.0
+-rwxrwxr-x 1 hyuse hyuse  836273 Dec 12 15:55 libjpeg-a41b0190.so.62.4.0
+-rwxrwxr-x 1 hyuse hyuse  519073 Dec 12 15:55 liblcms2-cc10e42f.so.2.0.17
+-rwxrwxr-x 1 hyuse hyuse  266369 Dec 12 15:55 liblzma-64b7ab39.so.5.8.1
+-rwxrwxr-x 1 hyuse hyuse  585849 Dec 12 15:55 libopenjp2-94e588ba.so.2.5.4
+-rwxrwxr-x 1 hyuse hyuse  278001 Dec 12 15:55 libpng16-00127801.so.16.50.0
+-rwxrwxr-x 1 hyuse hyuse   46113 Dec 12 15:55 libsharpyuv-95d8a097.so.0.1.2
+-rwxrwxr-x 1 hyuse hyuse  754729 Dec 12 15:55 libtiff-295fd75c.so.6.2.0
+-rwxrwxr-x 1 hyuse hyuse  731209 Dec 12 15:55 libwebp-d8b9687f.so.7.2.0
+-rwxrwxr-x 1 hyuse hyuse   30217 Dec 12 15:55 libwebpdemux-747f2b49.so.2.0.17
+-rwxrwxr-x 1 hyuse hyuse   58617 Dec 12 15:55 libwebpmux-7f11e5ce.so.3.1.2
+-rwxrwxr-x 1 hyuse hyuse   22081 Dec 12 15:55 libXau-154567c4.so.6.0.0
+-rwxrwxr-x 1 hyuse hyuse  251425 Dec 12 15:55 libxcb-64009ff3.so.1.1.0
+-rwxrwxr-x 1 hyuse hyuse 1800497 Dec 12 15:55 libzstd-761a17b6.so.1.5.7
+
+/tmp/tmp.tXbOYgJTzP/protobuf-5.29.5.dist-info:
+total 28
+-rw-rw-r-- 1 hyuse hyuse    4 Dec 12 15:55 INSTALLER
+-rw-rw-r-- 1 hyuse hyuse 1732 Dec 12 15:55 LICENSE
+-rw-rw-r-- 1 hyuse hyuse  592 Dec 12 15:55 METADATA
+-rw-rw-r-- 1 hyuse hyuse 9021 Dec 12 15:55 RECORD
+-rw-rw-r-- 1 hyuse hyuse  110 Dec 12 15:55 WHEEL
+
+/tmp/tmp.tXbOYgJTzP/pyautogen:
+total 4
+-rw-rw-r-- 1 hyuse hyuse    0 Dec 12 15:55 __init__.py
+drwxrwxr-x 2 hyuse hyuse 4096 Dec 12 15:55 __pycache__
+
+/tmp/tmp.tXbOYgJTzP/pyautogen/__pycache__:
+total 4
+-rw-rw-r-- 1 hyuse hyuse 154 Dec 12 15:55 __init__.cpython-312.pyc
+
+/tmp/tmp.tXbOYgJTzP/pyautogen-0.10.0.dist-info:
+total 20
+-rw-rw-r-- 1 hyuse hyuse    4 Dec 12 15:55 INSTALLER
+drwxrwxr-x 2 hyuse hyuse 4096 Dec 12 15:55 licenses
+-rw-rw-r-- 1 hyuse hyuse 2609 Dec 12 15:55 METADATA
+-rw-rw-r-- 1 hyuse hyuse  632 Dec 12 15:55 RECORD
+-rw-rw-r-- 1 hyuse hyuse    0 Dec 12 15:55 REQUESTED
+-rw-rw-r-- 1 hyuse hyuse   87 Dec 12 15:55 WHEEL
+
+/tmp/tmp.tXbOYgJTzP/pyautogen-0.10.0.dist-info/licenses:
+total 4
+-rw-rw-r-- 1 hyuse hyuse 1141 Dec 12 15:55 LICENSE-CODE
+
+/tmp/tmp.tXbOYgJTzP/__pycache__:
+total 196
+-rw-rw-r-- 1 hyuse hyuse  21211 Dec 12 15:55 jsonref.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   9100 Dec 12 15:55 proxytypes.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 163720 Dec 12 15:55 typing_extensions.cpython-312.pyc
+
+/tmp/tmp.tXbOYgJTzP/pydantic:
+total 832
+-rw-rw-r-- 1 hyuse hyuse   4937 Dec 12 15:55 aliases.py
+-rw-rw-r-- 1 hyuse hyuse   2124 Dec 12 15:55 alias_generators.py
+-rw-rw-r-- 1 hyuse hyuse   4407 Dec 12 15:55 annotated_handlers.py
+-rw-rw-r-- 1 hyuse hyuse    148 Dec 12 15:55 class_validators.py
+-rw-rw-r-- 1 hyuse hyuse  21481 Dec 12 15:55 color.py
+-rw-rw-r-- 1 hyuse hyuse  44267 Dec 12 15:55 config.py
+-rw-rw-r-- 1 hyuse hyuse  18936 Dec 12 15:55 dataclasses.py
+-rw-rw-r-- 1 hyuse hyuse    150 Dec 12 15:55 datetime_parse.py
+-rw-rw-r-- 1 hyuse hyuse    145 Dec 12 15:55 decorator.py
+drwxrwxr-x 3 hyuse hyuse   4096 Dec 12 15:55 deprecated
+-rw-rw-r-- 1 hyuse hyuse    148 Dec 12 15:55 env_settings.py
+-rw-rw-r-- 1 hyuse hyuse   6002 Dec 12 15:55 errors.py
+-rw-rw-r-- 1 hyuse hyuse    150 Dec 12 15:55 error_wrappers.py
+drwxrwxr-x 3 hyuse hyuse   4096 Dec 12 15:55 experimental
+-rw-rw-r-- 1 hyuse hyuse  79194 Dec 12 15:55 fields.py
+-rw-rw-r-- 1 hyuse hyuse  17151 Dec 12 15:55 functional_serializers.py
+-rw-rw-r-- 1 hyuse hyuse  31839 Dec 12 15:55 functional_validators.py
+-rw-rw-r-- 1 hyuse hyuse    144 Dec 12 15:55 generics.py
+-rw-rw-r-- 1 hyuse hyuse  15812 Dec 12 15:55 __init__.py
+drwxrwxr-x 3 hyuse hyuse   4096 Dec 12 15:55 _internal
+-rw-rw-r-- 1 hyuse hyuse    140 Dec 12 15:55 json.py
+-rw-rw-r-- 1 hyuse hyuse 123653 Dec 12 15:55 json_schema.py
+-rw-rw-r-- 1 hyuse hyuse  84205 Dec 12 15:55 main.py
+-rw-rw-r-- 1 hyuse hyuse  12160 Dec 12 15:55 _migration.py
+-rw-rw-r-- 1 hyuse hyuse  58986 Dec 12 15:55 mypy.py
+-rw-rw-r-- 1 hyuse hyuse  42099 Dec 12 15:55 networks.py
+-rw-rw-r-- 1 hyuse hyuse    141 Dec 12 15:55 parse.py
+drwxrwxr-x 3 hyuse hyuse   4096 Dec 12 15:55 plugin
+drwxrwxr-x 2 hyuse hyuse   4096 Dec 12 15:55 __pycache__
+-rw-rw-r-- 1 hyuse hyuse      0 Dec 12 15:55 py.typed
+-rw-rw-r-- 1 hyuse hyuse   6311 Dec 12 15:55 root_model.py
+-rw-rw-r-- 1 hyuse hyuse    142 Dec 12 15:55 schema.py
+-rw-rw-r-- 1 hyuse hyuse    141 Dec 12 15:55 tools.py
+-rw-rw-r-- 1 hyuse hyuse  35653 Dec 12 15:55 type_adapter.py
+-rw-rw-r-- 1 hyuse hyuse 105431 Dec 12 15:55 types.py
+-rw-rw-r-- 1 hyuse hyuse    138 Dec 12 15:55 typing.py
+-rw-rw-r-- 1 hyuse hyuse    141 Dec 12 15:55 utils.py
+drwxrwxr-x 3 hyuse hyuse   4096 Dec 12 15:55 v1
+-rw-rw-r-- 1 hyuse hyuse   4389 Dec 12 15:55 validate_call_decorator.py
+-rw-rw-r-- 1 hyuse hyuse    146 Dec 12 15:55 validators.py
+-rw-rw-r-- 1 hyuse hyuse   3985 Dec 12 15:55 version.py
+-rw-rw-r-- 1 hyuse hyuse   4802 Dec 12 15:55 warnings.py
+
+/tmp/tmp.tXbOYgJTzP/pydantic/deprecated:
+total 56
+-rw-rw-r-- 1 hyuse hyuse 10273 Dec 12 15:55 class_validators.py
+-rw-rw-r-- 1 hyuse hyuse  2663 Dec 12 15:55 config.py
+-rw-rw-r-- 1 hyuse hyuse  7618 Dec 12 15:55 copy_internals.py
+-rw-rw-r-- 1 hyuse hyuse 10845 Dec 12 15:55 decorator.py
+-rw-rw-r-- 1 hyuse hyuse     0 Dec 12 15:55 __init__.py
+-rw-rw-r-- 1 hyuse hyuse  4657 Dec 12 15:55 json.py
+-rw-rw-r-- 1 hyuse hyuse  2511 Dec 12 15:55 parse.py
+drwxrwxr-x 2 hyuse hyuse  4096 Dec 12 15:55 __pycache__
+-rw-rw-r-- 1 hyuse hyuse  3330 Dec 12 15:55 tools.py
+
+/tmp/tmp.tXbOYgJTzP/pydantic/deprecated/__pycache__:
+total 64
+-rw-rw-r-- 1 hyuse hyuse 11700 Dec 12 15:55 class_validators.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  4041 Dec 12 15:55 config.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  8614 Dec 12 15:55 copy_internals.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 14002 Dec 12 15:55 decorator.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   164 Dec 12 15:55 __init__.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  6160 Dec 12 15:55 json.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  3370 Dec 12 15:55 parse.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  3506 Dec 12 15:55 tools.cpython-312.pyc
+
+/tmp/tmp.tXbOYgJTzP/pydantic/experimental:
+total 40
+-rw-rw-r-- 1 hyuse hyuse  1866 Dec 12 15:55 arguments_schema.py
+-rw-rw-r-- 1 hyuse hyuse   104 Dec 12 15:55 __init__.py
+-rw-rw-r-- 1 hyuse hyuse   127 Dec 12 15:55 missing_sentinel.py
+-rw-rw-r-- 1 hyuse hyuse 23582 Dec 12 15:55 pipeline.py
+drwxrwxr-x 2 hyuse hyuse  4096 Dec 12 15:55 __pycache__
+
+/tmp/tmp.tXbOYgJTzP/pydantic/experimental/__pycache__:
+total 48
+-rw-rw-r-- 1 hyuse hyuse  2370 Dec 12 15:55 arguments_schema.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   278 Dec 12 15:55 __init__.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   319 Dec 12 15:55 missing_sentinel.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 34431 Dec 12 15:55 pipeline.cpython-312.pyc
+
+/tmp/tmp.tXbOYgJTzP/pydantic/_internal:
+total 540
+-rw-rw-r-- 1 hyuse hyuse  14674 Dec 12 15:55 _config.py
+-rw-rw-r-- 1 hyuse hyuse   5162 Dec 12 15:55 _core_metadata.py
+-rw-rw-r-- 1 hyuse hyuse   6487 Dec 12 15:55 _core_utils.py
+-rw-rw-r-- 1 hyuse hyuse  13158 Dec 12 15:55 _dataclasses.py
+-rw-rw-r-- 1 hyuse hyuse  33529 Dec 12 15:55 _decorators.py
+-rw-rw-r-- 1 hyuse hyuse   6185 Dec 12 15:55 _decorators_v1.py
+-rw-rw-r-- 1 hyuse hyuse  25478 Dec 12 15:55 _discriminated_union.py
+-rw-rw-r-- 1 hyuse hyuse   4127 Dec 12 15:55 _docs_extraction.py
+-rw-rw-r-- 1 hyuse hyuse  28093 Dec 12 15:55 _fields.py
+-rw-rw-r-- 1 hyuse hyuse    611 Dec 12 15:55 _forward_ref.py
+-rw-rw-r-- 1 hyuse hyuse 132665 Dec 12 15:55 _generate_schema.py
+-rw-rw-r-- 1 hyuse hyuse  23822 Dec 12 15:55 _generics.py
+-rw-rw-r-- 1 hyuse hyuse    809 Dec 12 15:55 _git.py
+-rw-rw-r-- 1 hyuse hyuse    402 Dec 12 15:55 _import_utils.py
+-rw-rw-r-- 1 hyuse hyuse      0 Dec 12 15:55 __init__.py
+-rw-rw-r-- 1 hyuse hyuse    144 Dec 12 15:55 _internal_dataclass.py
+-rw-rw-r-- 1 hyuse hyuse  16765 Dec 12 15:55 _known_annotated_metadata.py
+-rw-rw-r-- 1 hyuse hyuse   8885 Dec 12 15:55 _mock_val_ser.py
+-rw-rw-r-- 1 hyuse hyuse  37783 Dec 12 15:55 _model_construction.py
+-rw-rw-r-- 1 hyuse hyuse  12878 Dec 12 15:55 _namespace_utils.py
+drwxrwxr-x 2 hyuse hyuse   4096 Dec 12 15:55 __pycache__
+-rw-rw-r-- 1 hyuse hyuse   5172 Dec 12 15:55 _repr.py
+-rw-rw-r-- 1 hyuse hyuse   9114 Dec 12 15:55 _schema_gather.py
+-rw-rw-r-- 1 hyuse hyuse   4842 Dec 12 15:55 _schema_generation_shared.py
+-rw-rw-r-- 1 hyuse hyuse   1491 Dec 12 15:55 _serializers.py
+-rw-rw-r-- 1 hyuse hyuse   6779 Dec 12 15:55 _signature.py
+-rw-rw-r-- 1 hyuse hyuse  30309 Dec 12 15:55 _typing_extra.py
+-rw-rw-r-- 1 hyuse hyuse  15912 Dec 12 15:55 _utils.py
+-rw-rw-r-- 1 hyuse hyuse   5321 Dec 12 15:55 _validate_call.py
+-rw-rw-r-- 1 hyuse hyuse  20588 Dec 12 15:55 _validators.py
+
+/tmp/tmp.tXbOYgJTzP/pydantic/_internal/__pycache__:
+total 516
+-rw-rw-r-- 1 hyuse hyuse  15630 Dec 12 15:55 _config.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   4583 Dec 12 15:55 _core_metadata.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   7693 Dec 12 15:55 _core_utils.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  13395 Dec 12 15:55 _dataclasses.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  36737 Dec 12 15:55 _decorators.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   8564 Dec 12 15:55 _decorators_v1.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  20829 Dec 12 15:55 _discriminated_union.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   5276 Dec 12 15:55 _docs_extraction.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  24335 Dec 12 15:55 _fields.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   1272 Dec 12 15:55 _forward_ref.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 130665 Dec 12 15:55 _generate_schema.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  24323 Dec 12 15:55 _generics.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   1478 Dec 12 15:55 _git.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse    791 Dec 12 15:55 _import_utils.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse    163 Dec 12 15:55 __init__.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse    312 Dec 12 15:55 _internal_dataclass.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  14215 Dec 12 15:55 _known_annotated_metadata.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  11073 Dec 12 15:55 _mock_val_ser.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  35087 Dec 12 15:55 _model_construction.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  12274 Dec 12 15:55 _namespace_utils.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   7821 Dec 12 15:55 _repr.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   7663 Dec 12 15:55 _schema_gather.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   6189 Dec 12 15:55 _schema_generation_shared.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   2084 Dec 12 15:55 _serializers.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   6732 Dec 12 15:55 _signature.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  28215 Dec 12 15:55 _typing_extra.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  19761 Dec 12 15:55 _utils.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   6950 Dec 12 15:55 _validate_call.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  22920 Dec 12 15:55 _validators.cpython-312.pyc
+
+/tmp/tmp.tXbOYgJTzP/pydantic/plugin:
+total 24
+-rw-rw-r-- 1 hyuse hyuse 7333 Dec 12 15:55 __init__.py
+-rw-rw-r-- 1 hyuse hyuse 2210 Dec 12 15:55 _loader.py
+drwxrwxr-x 2 hyuse hyuse 4096 Dec 12 15:55 __pycache__
+-rw-rw-r-- 1 hyuse hyuse 5267 Dec 12 15:55 _schema_validator.py
+
+/tmp/tmp.tXbOYgJTzP/pydantic/plugin/__pycache__:
+total 24
+-rw-rw-r-- 1 hyuse hyuse 8906 Dec 12 15:55 __init__.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 2406 Dec 12 15:55 _loader.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 6906 Dec 12 15:55 _schema_validator.cpython-312.pyc
+
+/tmp/tmp.tXbOYgJTzP/pydantic/__pycache__:
+total 772
+-rw-rw-r-- 1 hyuse hyuse   6540 Dec 12 15:55 aliases.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   3258 Dec 12 15:55 alias_generators.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   5464 Dec 12 15:55 annotated_handlers.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse    338 Dec 12 15:55 class_validators.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  30121 Dec 12 15:55 color.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   7470 Dec 12 15:55 config.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  17311 Dec 12 15:55 dataclasses.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse    338 Dec 12 15:55 datetime_parse.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse    328 Dec 12 15:55 decorator.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse    334 Dec 12 15:55 env_settings.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   7599 Dec 12 15:55 errors.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse    338 Dec 12 15:55 error_wrappers.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  72912 Dec 12 15:55 fields.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  17901 Dec 12 15:55 functional_serializers.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  34710 Dec 12 15:55 functional_validators.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse    326 Dec 12 15:55 generics.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  14398 Dec 12 15:55 __init__.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse    318 Dec 12 15:55 json.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 120127 Dec 12 15:55 json_schema.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  77306 Dec 12 15:55 main.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  10991 Dec 12 15:55 _migration.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  61767 Dec 12 15:55 mypy.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  50189 Dec 12 15:55 networks.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse    320 Dec 12 15:55 parse.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   7781 Dec 12 15:55 root_model.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse    322 Dec 12 15:55 schema.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse    320 Dec 12 15:55 tools.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  35522 Dec 12 15:55 type_adapter.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  96757 Dec 12 15:55 types.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse    318 Dec 12 15:55 typing.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse    320 Dec 12 15:55 utils.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   5416 Dec 12 15:55 validate_call_decorator.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse    330 Dec 12 15:55 validators.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   4768 Dec 12 15:55 version.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   7182 Dec 12 15:55 warnings.cpython-312.pyc
+
+/tmp/tmp.tXbOYgJTzP/pydantic/v1:
+total 508
+-rw-rw-r-- 1 hyuse hyuse  3157 Dec 12 15:55 annotated_types.py
+-rw-rw-r-- 1 hyuse hyuse 14672 Dec 12 15:55 class_validators.py
+-rw-rw-r-- 1 hyuse hyuse 16844 Dec 12 15:55 color.py
+-rw-rw-r-- 1 hyuse hyuse  6532 Dec 12 15:55 config.py
+-rw-rw-r-- 1 hyuse hyuse 18172 Dec 12 15:55 dataclasses.py
+-rw-rw-r-- 1 hyuse hyuse  7724 Dec 12 15:55 datetime_parse.py
+-rw-rw-r-- 1 hyuse hyuse 10339 Dec 12 15:55 decorator.py
+-rw-rw-r-- 1 hyuse hyuse 14105 Dec 12 15:55 env_settings.py
+-rw-rw-r-- 1 hyuse hyuse 17726 Dec 12 15:55 errors.py
+-rw-rw-r-- 1 hyuse hyuse  5196 Dec 12 15:55 error_wrappers.py
+-rw-rw-r-- 1 hyuse hyuse 50649 Dec 12 15:55 fields.py
+-rw-rw-r-- 1 hyuse hyuse 17871 Dec 12 15:55 generics.py
+-rw-rw-r-- 1 hyuse hyuse 14847 Dec 12 15:55 _hypothesis_plugin.py
+-rw-rw-r-- 1 hyuse hyuse  3164 Dec 12 15:55 __init__.py
+-rw-rw-r-- 1 hyuse hyuse  3390 Dec 12 15:55 json.py
+-rw-rw-r-- 1 hyuse hyuse 44824 Dec 12 15:55 main.py
+-rw-rw-r-- 1 hyuse hyuse 38860 Dec 12 15:55 mypy.py
+-rw-rw-r-- 1 hyuse hyuse 22124 Dec 12 15:55 networks.py
+-rw-rw-r-- 1 hyuse hyuse  1821 Dec 12 15:55 parse.py
+drwxrwxr-x 2 hyuse hyuse  4096 Dec 12 15:55 __pycache__
+-rw-rw-r-- 1 hyuse hyuse     0 Dec 12 15:55 py.typed
+-rw-rw-r-- 1 hyuse hyuse 47801 Dec 12 15:55 schema.py
+-rw-rw-r-- 1 hyuse hyuse  2881 Dec 12 15:55 tools.py
+-rw-rw-r-- 1 hyuse hyuse 35455 Dec 12 15:55 types.py
+-rw-rw-r-- 1 hyuse hyuse 19677 Dec 12 15:55 typing.py
+-rw-rw-r-- 1 hyuse hyuse 25989 Dec 12 15:55 utils.py
+-rw-rw-r-- 1 hyuse hyuse 22187 Dec 12 15:55 validators.py
+-rw-rw-r-- 1 hyuse hyuse  1039 Dec 12 15:55 version.py
+
+/tmp/tmp.tXbOYgJTzP/pydantic/v1/__pycache__:
+total 624
+-rw-rw-r-- 1 hyuse hyuse  3840 Dec 12 15:55 annotated_types.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 19639 Dec 12 15:55 class_validators.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 25794 Dec 12 15:55 color.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  8367 Dec 12 15:55 config.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 22737 Dec 12 15:55 dataclasses.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 10313 Dec 12 15:55 datetime_parse.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 13896 Dec 12 15:55 decorator.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 17703 Dec 12 15:55 env_settings.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 29565 Dec 12 15:55 errors.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  8896 Dec 12 15:55 error_wrappers.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 57394 Dec 12 15:55 fields.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 16960 Dec 12 15:55 generics.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 20509 Dec 12 15:55 _hypothesis_plugin.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  2485 Dec 12 15:55 __init__.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  5197 Dec 12 15:55 json.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 48237 Dec 12 15:55 main.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 46400 Dec 12 15:55 mypy.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 29526 Dec 12 15:55 networks.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  2714 Dec 12 15:55 parse.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 48466 Dec 12 15:55 schema.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  3847 Dec 12 15:55 tools.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 48469 Dec 12 15:55 types.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 22625 Dec 12 15:55 typing.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 35251 Dec 12 15:55 utils.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 30865 Dec 12 15:55 validators.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  1926 Dec 12 15:55 version.cpython-312.pyc
+
+/tmp/tmp.tXbOYgJTzP/pydantic-2.12.5.dist-info:
+total 120
+-rw-rw-r-- 1 hyuse hyuse     4 Dec 12 15:55 INSTALLER
+drwxrwxr-x 2 hyuse hyuse  4096 Dec 12 15:55 licenses
+-rw-rw-r-- 1 hyuse hyuse 90587 Dec 12 15:55 METADATA
+-rw-rw-r-- 1 hyuse hyuse 15455 Dec 12 15:55 RECORD
+-rw-rw-r-- 1 hyuse hyuse    87 Dec 12 15:55 WHEEL
+
+/tmp/tmp.tXbOYgJTzP/pydantic-2.12.5.dist-info/licenses:
+total 4
+-rw-rw-r-- 1 hyuse hyuse 1129 Dec 12 15:55 LICENSE
+
+/tmp/tmp.tXbOYgJTzP/pydantic_core:
+total 4980
+-rw-rw-r-- 1 hyuse hyuse  154730 Dec 12 15:55 core_schema.py
+-rw-rw-r-- 1 hyuse hyuse    5115 Dec 12 15:55 __init__.py
+drwxrwxr-x 2 hyuse hyuse    4096 Dec 12 15:55 __pycache__
+-rwxrwxr-x 1 hyuse hyuse 4883472 Dec 12 15:55 _pydantic_core.cpython-312-x86_64-linux-gnu.so
+-rw-rw-r-- 1 hyuse hyuse   44927 Dec 12 15:55 _pydantic_core.pyi
+-rw-rw-r-- 1 hyuse hyuse       0 Dec 12 15:55 py.typed
+
+/tmp/tmp.tXbOYgJTzP/pydantic_core/__pycache__:
+total 156
+-rw-rw-r-- 1 hyuse hyuse 155106 Dec 12 15:55 core_schema.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse   3119 Dec 12 15:55 __init__.cpython-312.pyc
+
+/tmp/tmp.tXbOYgJTzP/pydantic_core-2.41.5.dist-info:
+total 24
+-rw-rw-r-- 1 hyuse hyuse    4 Dec 12 15:55 INSTALLER
+drwxrwxr-x 2 hyuse hyuse 4096 Dec 12 15:55 licenses
+-rw-rw-r-- 1 hyuse hyuse 7277 Dec 12 15:55 METADATA
+-rw-rw-r-- 1 hyuse hyuse 1002 Dec 12 15:55 RECORD
+-rw-rw-r-- 1 hyuse hyuse  129 Dec 12 15:55 WHEEL
+
+/tmp/tmp.tXbOYgJTzP/pydantic_core-2.41.5.dist-info/licenses:
+total 4
+-rw-rw-r-- 1 hyuse hyuse 1080 Dec 12 15:55 LICENSE
+
+/tmp/tmp.tXbOYgJTzP/typing_extensions-4.15.0.dist-info:
+total 20
+-rw-rw-r-- 1 hyuse hyuse    4 Dec 12 15:55 INSTALLER
+drwxrwxr-x 2 hyuse hyuse 4096 Dec 12 15:55 licenses
+-rw-rw-r-- 1 hyuse hyuse 3259 Dec 12 15:55 METADATA
+-rw-rw-r-- 1 hyuse hyuse  580 Dec 12 15:55 RECORD
+-rw-rw-r-- 1 hyuse hyuse   82 Dec 12 15:55 WHEEL
+
+/tmp/tmp.tXbOYgJTzP/typing_extensions-4.15.0.dist-info/licenses:
+total 16
+-rw-rw-r-- 1 hyuse hyuse 13936 Dec 12 15:55 LICENSE
+
+/tmp/tmp.tXbOYgJTzP/typing_inspection:
+total 60
+-rw-rw-r-- 1 hyuse hyuse     0 Dec 12 15:55 __init__.py
+-rw-rw-r-- 1 hyuse hyuse 22534 Dec 12 15:55 introspection.py
+drwxrwxr-x 2 hyuse hyuse  4096 Dec 12 15:55 __pycache__
+-rw-rw-r-- 1 hyuse hyuse     0 Dec 12 15:55 py.typed
+-rw-rw-r-- 1 hyuse hyuse 17166 Dec 12 15:55 typing_objects.py
+-rw-rw-r-- 1 hyuse hyuse  9401 Dec 12 15:55 typing_objects.pyi
+
+/tmp/tmp.tXbOYgJTzP/typing_inspection/__pycache__:
+total 44
+-rw-rw-r-- 1 hyuse hyuse   162 Dec 12 15:55 __init__.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 17766 Dec 12 15:55 introspection.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 17343 Dec 12 15:55 typing_objects.cpython-312.pyc
+
+/tmp/tmp.tXbOYgJTzP/typing_inspection-0.4.2.dist-info:
+total 20
+-rw-rw-r-- 1 hyuse hyuse    4 Dec 12 15:55 INSTALLER
+drwxrwxr-x 2 hyuse hyuse 4096 Dec 12 15:55 licenses
+-rw-rw-r-- 1 hyuse hyuse 2552 Dec 12 15:55 METADATA
+-rw-rw-r-- 1 hyuse hyuse 1076 Dec 12 15:55 RECORD
+-rw-rw-r-- 1 hyuse hyuse   87 Dec 12 15:55 WHEEL
+
+/tmp/tmp.tXbOYgJTzP/typing_inspection-0.4.2.dist-info/licenses:
+total 4
+-rw-rw-r-- 1 hyuse hyuse 1090 Dec 12 15:55 LICENSE
+
+/tmp/tmp.tXbOYgJTzP/zipp:
+total 28
+drwxrwxr-x 3 hyuse hyuse  4096 Dec 12 15:55 compat
+-rw-rw-r-- 1 hyuse hyuse   575 Dec 12 15:55 _functools.py
+-rw-rw-r-- 1 hyuse hyuse  3382 Dec 12 15:55 glob.py
+-rw-rw-r-- 1 hyuse hyuse 11976 Dec 12 15:55 __init__.py
+drwxrwxr-x 2 hyuse hyuse  4096 Dec 12 15:55 __pycache__
+
+/tmp/tmp.tXbOYgJTzP/zipp/compat:
+total 16
+-rw-rw-r-- 1 hyuse hyuse    0 Dec 12 15:55 __init__.py
+-rw-rw-r-- 1 hyuse hyuse  783 Dec 12 15:55 overlay.py
+-rw-rw-r-- 1 hyuse hyuse  256 Dec 12 15:55 py310.py
+-rw-rw-r-- 1 hyuse hyuse  654 Dec 12 15:55 py313.py
+drwxrwxr-x 2 hyuse hyuse 4096 Dec 12 15:55 __pycache__
+
+/tmp/tmp.tXbOYgJTzP/zipp/compat/__pycache__:
+total 16
+-rw-rw-r-- 1 hyuse hyuse  156 Dec 12 15:55 __init__.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 1405 Dec 12 15:55 overlay.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  472 Dec 12 15:55 py310.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 1586 Dec 12 15:55 py313.cpython-312.pyc
+
+/tmp/tmp.tXbOYgJTzP/zipp/__pycache__:
+total 36
+-rw-rw-r-- 1 hyuse hyuse   996 Dec 12 15:55 _functools.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse  5636 Dec 12 15:55 glob.cpython-312.pyc
+-rw-rw-r-- 1 hyuse hyuse 20505 Dec 12 15:55 __init__.cpython-312.pyc
+
+/tmp/tmp.tXbOYgJTzP/zipp-3.23.0.dist-info:
+total 24
+-rw-rw-r-- 1 hyuse hyuse    4 Dec 12 15:55 INSTALLER
+drwxrwxr-x 2 hyuse hyuse 4096 Dec 12 15:55 licenses
+-rw-rw-r-- 1 hyuse hyuse 3563 Dec 12 15:55 METADATA
+-rw-rw-r-- 1 hyuse hyuse 1340 Dec 12 15:55 RECORD
+-rw-rw-r-- 1 hyuse hyuse    5 Dec 12 15:55 top_level.txt
+-rw-rw-r-- 1 hyuse hyuse   91 Dec 12 15:55 WHEEL
+
+/tmp/tmp.tXbOYgJTzP/zipp-3.23.0.dist-info/licenses:
+total 4
+-rw-rw-r-- 1 hyuse hyuse 1076 Dec 12 15:55 LICENSE

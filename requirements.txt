@@ -1,0 +1,6 @@
+autogen-agentchat
+autogen-ext
+openai
+tiktoken
+python-dotenv
+google-generativeai
